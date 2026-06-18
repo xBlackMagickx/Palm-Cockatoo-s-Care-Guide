@@ -1,0 +1,3111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avian Luxe - The Definitive Palm Cockatoo Care Guide for South African Aviculturists</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --deep-gold: #B8860B;
+            --rich-black: #1a1a1a;
+            --charcoal: #2d2d2d;
+            --cream: #FDF5E6;
+            --ivory: #FFFFF0;
+            --accent-red: #8B0000;
+            --tropical-green: #228B22;
+            --vibrant-orange: #FF8C00;
+            --deep-purple: #4B0082;
+            --soft-pink: #FFB6C1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--rich-black);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-container img {
+            height: 60px;
+            width: auto;
+            border-radius: 8px;
+        }
+
+        .brand-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--primary-gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--ivory);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary-gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            background: linear-gradient(135deg, var(--rich-black) 0%, var(--charcoal) 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .title-logo {
+            max-width: 600px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 2rem;
+            filter: drop-shadow(0 4px 20px rgba(212, 175, 55, 0.3));
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--ivory);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-date {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid var(--primary-gold);
+            padding: 0.5rem 2rem;
+            border-radius: 30px;
+            color: var(--primary-gold);
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        /* Table of Contents */
+        .toc-section {
+            padding: 5rem 2rem;
+            background: var(--ivory);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            color: var(--rich-black);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--primary-gold);
+        }
+
+        .section-header p {
+            color: var(--charcoal);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 1.5rem auto 0;
+        }
+
+        .toc-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .toc-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--primary-gold);
+            cursor: pointer;
+        }
+
+        .toc-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border-left-color: var(--vibrant-orange);
+        }
+
+        .toc-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            color: var(--primary-gold);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .toc-title {
+            font-size: 1.1rem;
+            color: var(--rich-black);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .toc-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Chapter Sections */
+        .chapter {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .chapter:nth-child(odd) {
+            background: linear-gradient(to right, var(--cream), var(--ivory));
+        }
+
+        .chapter:nth-child(even) {
+            background: white;
+        }
+
+        .chapter-header {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .chapter-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            color: var(--primary-gold);
+            font-weight: 700;
+            line-height: 1;
+            opacity: 0.3;
+        }
+
+        .chapter-title {
+            font-size: 2.2rem;
+            color: var(--rich-black);
+            flex: 1;
+        }
+
+        .chapter-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .chapter-text {
+            font-size: 1.05rem;
+            color: var(--charcoal);
+        }
+
+        .chapter-text h3 {
+            font-size: 1.4rem;
+            color: var(--deep-gold);
+            margin: 2rem 0 1rem;
+        }
+
+        .chapter-text ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .chapter-text li {
+            margin-bottom: 0.5rem;
+        }
+
+        .chapter-image {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .chapter-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .chapter-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-placeholder {
+            background: linear-gradient(135deg, var(--charcoal) 0%, var(--rich-black) 100%);
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+            border-radius: 12px;
+        }
+
+        /* Special Sections */
+        .highlight-box {
+            background: linear-gradient(135deg, var(--primary-gold) 0%, var(--deep-gold) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .highlight-box h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            border-left: 5px solid var(--accent-red);
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin: 2rem 0;
+        }
+
+        .warning-box h4 {
+            color: var(--accent-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .info-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-top: 3px solid var(--tropical-green);
+        }
+
+        .info-card h4 {
+            color: var(--tropical-green);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Full-width Image Sections */
+        .full-width-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            margin: 3rem 0;
+            border-radius: 12px;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            aspect-ratio: 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--rich-black);
+            color: var(--ivory);
+            padding: 4rem 2rem 2rem;
+            text-align: center;
+        }
+
+        .footer-logo {
+            max-width: 200px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+        }
+
+        .footer-tagline {
+            font-size: 1.1rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .footer-date {
+            font-size: 0.9rem;
+            color: #888;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-gold);
+            color: var(--rich-black);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 999;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            background: var(--deep-gold);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .chapter-content {
+                grid-template-columns: 1fr;
+            }
+
+            .chapter-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .chapter-number {
+                font-size: 3rem;
+            }
+
+            .full-width-image {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            html {
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 4rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .chapter {
+                padding: 3rem 1rem;
+            }
+
+            .toc-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Smooth Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--cream);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-gold);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--deep-gold);
+        }
+
+        /* Print Styles */
+        @media print {
+            .navbar, .back-to-top, .mobile-menu-btn {
+                display: none;
+            }
+
+            .chapter {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo-container">
+                <img src="https://i.imgur.com/UXMiTzz.jpeg" alt="Avian Luxe Logo">
+                <span class="brand-name">AVIAN LUXE</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#toc">Contents</a></li>
+                <li><a href="#intro">Guide</a></li>
+                <li><a href="#breeding">Breeding</a></li>
+                <li><a href="#health">Health</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="https://i.imgur.com/hhMny0I.jpeg" alt="Avian Luxe Title" class="title-logo">
+            <h1>The Definitive Palm Cockatoo Care Guide</h1>
+            <p class="hero-subtitle">A Comprehensive Resource for South African Aviculturists, Breeders & Companion Caregivers</p>
+            <div class="hero-date">15 June 2026</div>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section id="toc" class="toc-section">
+        <div class="section-header">
+            <h2>Table of Contents</h2>
+            <p>Navigate through our comprehensive guide covering every aspect of Palm Cockatoo care, specifically tailored for the South African context</p>
+        </div>
+        <div class="toc-grid">
+            <div class="toc-card" onclick="scrollToSection('ch1')">
+                <div class="toc-number">01</div>
+                <div class="toc-title">Introduction to Palm Cockatoos</div>
+                <p>Discover the magnificent Goliath Cockatoo and what makes this species truly unique</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch2')">
+                <div class="toc-number">02</div>
+                <div class="toc-title">Natural History and Habitat</div>
+                <p>Explore the wild origins and ecological significance of Probosciger aterrimus</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch3')">
+                <div class="toc-number">03</div>
+                <div class="toc-title">Understanding the South African Context</div>
+                <p>Climate considerations and regional adaptations for successful keeping</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch4')">
+                <div class="toc-number">04</div>
+                <div class="toc-title">Legal Requirements and CITES Regulations</div>
+                <p>Essential permits, documentation and compliance for South African keepers</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch5')">
+                <div class="toc-number">05</div>
+                <div class="toc-title">Selecting Your Palm Cockatoo</div>
+                <p>Choosing healthy specimens from reputable sources and what to look for</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch6')">
+                <div class="toc-number">06</div>
+                <div class="toc-title">Housing: Cages and Aviaries</div>
+                <p>Specifications, dimensions and environmental controls for optimal living spaces</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch7')">
+                <div class="toc-number">07</div>
+                <div class="toc-title">Perch Requirements and Specifications</div>
+                <p>Natural branch selection, sizing and placement for foot health and enrichment</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch8')">
+                <div class="toc-number">08</div>
+                <div class="toc-title">Environmental Enrichment and Toys</div>
+                <p>Mental stimulation, foraging opportunities and preventing behavioural issues</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch9')">
+                <div class="toc-number">09</div>
+                <div class="toc-title">Dietary Requirements and Nutrition</div>
+                <p>Comprehensive feeding guidelines for optimal health and longevity</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch10')">
+                <div class="toc-number">10</div>
+                <div class="toc-title">Safe Foods and Toxic Foods</div>
+                <p>Critical knowledge of avian-safe nutrition and deadly substances to avoid</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch11')">
+                <div class="toc-number">11</div>
+                <div class="toc-title">Supplements and Nutritional Support</div>
+                <p>When and how to supplement for breeding, moulting and special needs</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch12')">
+                <div class="toc-number">12</div>
+                <div class="toc-title">Water Requirements and Quality</div>
+                <p>Hydration needs, water sources and bathing facilities for plumage health</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch13')">
+                <div class="toc-number">13</div>
+                <div class="toc-title">Daily Care and Maintenance Routines</div>
+                <p>Establishing effective husbandry practices and hygiene protocols</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch14')">
+                <div class="toc-number">14</div>
+                <div class="toc-title">Grooming Requirements</div>
+                <p>Beak, nail and feather care for presentation and health maintenance</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch15')">
+                <div class="toc-number">15</div>
+                <div class="toc-title">Behavioural Psychology and Training</div>
+                <p>Understanding avian cognition and positive reinforcement techniques</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch16')">
+                <div class="toc-number">16</div>
+                <div class="toc-title">Socialisation and Bonding</div>
+                <p>Building trust, managing relationships and preventing pair bonding issues</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch17')">
+                <div class="toc-number">17</div>
+                <div class="toc-title">Health and Disease Management</div>
+                <p>Recognising illness, quarantine protocols and treatment approaches</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch18')">
+                <div class="toc-number">18</div>
+                <div class="toc-title">Common Diseases, Illnesses and Cures</div>
+                <p>Diagnostic approaches and treatment protocols for prevalent conditions</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch19')">
+                <div class="toc-number">19</div>
+                <div class="toc-title">Preventative Health Measures</div>
+                <p>Vaccination, parasite control and biosecurity for long-term wellness</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch20')">
+                <div class="toc-number">20</div>
+                <div class="toc-title">Breeding Palm Cockatoos</div>
+                <p>Pair selection, conditioning and reproductive management strategies</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch21')">
+                <div class="toc-number">21</div>
+                <div class="toc-title">Nest Box Requirements and Specifications</div>
+                <p>Design, placement and monitoring for successful breeding outcomes</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch22')">
+                <div class="toc-number">22</div>
+                <div class="toc-title">Incubation and Hand-Rearing</div>
+                <p>Artificial incubation techniques and chick rearing best practices</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch23')">
+                <div class="toc-number">23</div>
+                <div class="toc-title">Chick Development and Weaning</div>
+                <p>Growth milestones, feeding schedules and fledgling transition protocols</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch24')">
+                <div class="toc-number">24</div>
+                <div class="toc-title">Emergency Preparedness and First Aid</div>
+                <p>Essential skills and supplies for critical care situations</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch25')">
+                <div class="toc-number">25</div>
+                <div class="toc-title">Record Keeping and Documentation</div>
+                <p>Systematic tracking for breeding success and veterinary compliance</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch26')">
+                <div class="toc-number">26</div>
+                <div class="toc-title">Working with Avian Veterinarians in South Africa</div>
+                <p>Building professional relationships and accessing specialist care</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch27')">
+                <div class="toc-number">27</div>
+                <div class="toc-title">Seasonal Care Considerations</div>
+                <p>Adapting husbandry practices to South Africa's diverse climate zones</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch28')">
+                <div class="toc-number">28</div>
+                <div class="toc-title">Travel and Transportation</div>
+                <p>Safe handling, carrier requirements and stress reduction during transit</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch29')">
+                <div class="toc-number">29</div>
+                <div class="toc-title">Conservation and Ethical Considerations</div>
+                <p>Supporting wild populations and responsible captive management</p>
+            </div>
+            <div class="toc-card" onclick="scrollToSection('ch30')">
+                <div class="toc-number">30</div>
+                <div class="toc-title">Resources and Further Reading</div>
+                <p>Essential references, organisations and continuing education opportunities</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 1: Introduction -->
+    <section id="ch1" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">01</div>
+            <h2 class="chapter-title">Introduction to Palm Cockatoos</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>The Palm Cockatoo (<em>Probosciger aterrimus</em>), also known as the Goliath Cockatoo or Great Black Cockatoo, represents one of the most magnificent and challenging species in aviculture. Native to the tropical rainforests of New Guinea and northern Australia, this extraordinary parrot commands respect from even the most experienced aviculturists worldwide.</p>
+                
+                <h3>Why Palm Cockatoos Captivate Aviculturists</h3>
+                <p>Standing as the largest of all cockatoo species, the Palm Cockatoo possesses an undeniable presence that few other parrots can match. Adults reach lengths of 55-60 cm and can weigh between 500-1,200 grams, with their distinctive erectile crest, massive beak, and striking red cheek patches creating an appearance of prehistoric grandeur.</p>
+                
+                <p>For South African aviculturists, keeping Palm Cockatoos represents both a significant commitment and an extraordinary privilege. These birds require specialised knowledge, substantial resources, and unwavering dedication to thrive in captivity. Their complex social needs, specific dietary requirements, and impressive longevity—often exceeding 50 years in well-managed collections—demand that keepers approach their care with the utmost seriousness and preparation.</p>
+
+                <h3>Species Overview</h3>
+                <ul>
+                    <li><strong>Scientific Name:</strong> Probosciger aterrimus</li>
+                    <li><strong>Common Names:</strong> Palm Cockatoo, Goliath Cockatoo, Great Black Cockatoo</li>
+                    <li><strong>Family:</strong> Cacatuidae</li>
+                    <li><strong>Subspecies:</strong> P. a. aterrimus, P. a. goliath, P. a. stenolophus</li>
+                    <li><strong>IUCN Status:</strong> Least Concern (though wild populations face increasing pressure)</li>
+                    <li><strong>CITES Appendix:</strong> I (strictest international trade regulations)</li>
+                </ul>
+
+                <h3>Is a Palm Cockatoo Right for You?</h3>
+                <p>Before acquiring a Palm Cockatoo, prospective keepers must honestly assess their capabilities, resources, and long-term commitment. These birds are not suitable for casual pet owners or those new to large parrot keeping. They require:</p>
+                <ul>
+                    <li>Significant financial investment in housing, diet, and veterinary care</li>
+                    <li>Daily interaction and mental stimulation for several hours</li>
+                    <li>Specialised avian veterinary support with experience in large cockatoos</li>
+                    <li>Understanding of complex behavioural needs and potential challenges</li>
+                    <li>Commitment spanning several decades</li>
+                    <li>Appropriate facilities that meet or exceed welfare standards</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-heart"></i> The Avian Luxe Philosophy</h3>
+                    <p>At Avian Luxe, we believe that exceptional aviculture begins with exceptional knowledge. This guide represents our commitment to elevating the standards of Palm Cockatoo care throughout South Africa, ensuring that every bird under human care thrives physically, mentally, and emotionally.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/OtbAPtE.jpeg" alt="Palm Cockatoo Portrait">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 2: Natural History -->
+    <section id="ch2" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">02</div>
+            <h2 class="chapter-title">Natural History and Habitat</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Understanding the evolutionary history and ecological niche of the Palm Cockatoo is fundamental to providing appropriate captive care. These birds have adapted over millennia to specific environmental conditions that inform every aspect of their husbandry requirements.</p>
+
+                <h3>Geographic Distribution</h3>
+                <p>Wild Palm Cockatoos inhabit the tropical rainforests of the Cape York Peninsula in Queensland, Australia, and throughout the island of New Guinea, including satellite islands. Their distribution is closely tied to the availability of specific food resources and suitable nesting hollows in mature trees.</p>
+
+                <h3>Habitat Characteristics</h3>
+                <p>In their natural environment, Palm Cockatoos demonstrate strong preferences for:</p>
+                <ul>
+                    <li><strong>Primary Rainforest:</strong> Dense canopy cover providing protection from predators and weather</li>
+                    <li><strong>Riparian Zones:</strong> Areas near water sources with abundant vegetation</li>
+                    <li><strong>Eucalyptus Woodlands:</strong> Edge habitats where forest meets open woodland</li>
+                    <li><strong>Canopy Level:</strong> Predominantly arboreal lifestyle, rarely descending to ground</li>
+                    <li><strong>Old-Growth Forests:</strong> Dependence on large, hollow-bearing trees for nesting</li>
+                </ul>
+
+                <h3>Wild Behaviour and Social Structure</h3>
+                <p>Palm Cockatoos exhibit complex social behaviours that vary seasonally. During non-breeding periods, they may form loose flocks of up to 50 individuals, though they are more commonly observed in pairs or small family groups. Their vocalisations carry for considerable distances through dense forest, serving territorial and social bonding functions.</p>
+
+                <p>One of the most remarkable behaviours documented in wild Palm Cockatoos is their use of tools. Males have been observed fashioning drumsticks from branches, using them to beat rhythmically against hollow trees as part of courtship displays. This rare non-human tool use highlights the species' cognitive sophistication and need for mental stimulation in captivity.</p>
+
+                <h3>Wild Diet and Foraging</h3>
+                <p>The natural diet consists predominantly of seeds from native palms, particularly the Nipa Palm and Pandanus species. They also consume:</p>
+                <ul>
+                    <li>Hard-shelled nuts requiring significant beak strength to crack</li>
+                    <li>Fruits, berries, and leaf buds</li>
+                    <li>Insects and their larvae, particularly during breeding season</li>
+                    <li>Flowers and nectar</li>
+                    <li>Mineral-rich soil and leaf litter</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Conservation Note</h4>
+                    <p>While currently listed as Least Concern, Palm Cockatoo populations face increasing pressure from habitat destruction, particularly the clearing of old-growth forests for agriculture and development. Climate change also poses significant threats to their specialised habitat requirements. Responsible captive management plays a crucial role in species preservation.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/mMi7vq4.jpeg" alt="Palm Cockatoo in Natural Habitat">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 3: South African Context -->
+    <section id="ch3" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">03</div>
+            <h2 class="chapter-title">Understanding the South African Context</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Successfully keeping Palm Cockatoos in South Africa requires adapting general husbandry principles to our unique climate, regulatory environment, and available resources. From the subtropical conditions of KwaZulu-Natal to the Mediterranean climate of the Western Cape, understanding regional variations is essential.</p>
+
+                <h3>Climate Considerations</h3>
+                <p>South Africa's diverse climate zones present both opportunities and challenges for Palm Cockatoo keepers:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>KwaZulu-Natal Coastal Region</h4>
+                        <p>High humidity and warm temperatures closely mimic natural habitat. Excellent for outdoor aviaries year-round, though cyclone-resistant construction is essential.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Highveld (Gauteng/Mpumalanga)</h4>
+                        <p>Sharp temperature variations between seasons require heated facilities. Cold, dry winters necessitate supplemental humidity and protection from frost.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Western Cape</h4>
+                        <p>Mediterranean climate with wet winters and dry summers. Outdoor housing possible for much of the year, though winter protection from cold winds and rain is critical.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Eastern Cape & Garden Route</h4>
+                        <p>Moderate climate with good rainfall. Generally suitable for outdoor aviaries with seasonal adjustments for temperature extremes.</p>
+                    </div>
+                </div>
+
+                <h3>Seasonal Management</h3>
+                <p>South Africa's reversed seasons compared to the Palm Cockatoo's native Australia require careful management of breeding cycles. While wild birds breed during the dry season (roughly corresponding to South African winter), captive birds may adapt to local conditions with appropriate environmental manipulation.</p>
+
+                <h3>Local Resource Availability</h3>
+                <p>Sourcing appropriate food items, enrichment materials, and veterinary services in South Africa requires establishing reliable supply chains. Key considerations include:</p>
+                <ul>
+                    <li>Availability of fresh palm nuts and native Australian seeds</li>
+                    <li>Import regulations for specialised feeds and supplements</li>
+                    <li>Local timber sources for perch and nest box construction</li>
+                    <li>Access to avian-specialist veterinarians, particularly in major centres</li>
+                    <li>Seasonal availability of fresh produce and foraging materials</li>
+                </ul>
+
+                <h3>Cultural and Community Aspects</h3>
+                <p>South Africa's avicultural community, while smaller than European or North American counterparts, is characterised by passionate dedication and growing expertise. Networking with experienced keepers, joining specialised clubs, and participating in conservation initiatives enriches both the keeper experience and outcomes for the birds.</p>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/YBZ1zTM.jpeg" alt="South African Aviculture">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 4: Legal Requirements -->
+    <section id="ch4" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">04</div>
+            <h2 class="chapter-title">Legal Requirements and CITES Regulations in South Africa</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Navigating the legal landscape surrounding Palm Cockatoo ownership in South Africa is not merely advisable—it is absolutely essential. As a CITES Appendix I species, these birds are subject to the strictest international trade regulations, and non-compliance can result in severe penalties including confiscation, fines, and criminal prosecution.</p>
+
+                <h3>CITES and International Trade</h3>
+                <p>The Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) regulates all international movement of Palm Cockatoos. Appendix I listing means:</p>
+                <ul>
+                    <li>Commercial international trade is prohibited</li>
+                    <li>Non-commercial trade requires both import and export permits from respective CITES Management Authorities</li>
+                    <li>All specimens must be accompanied by valid CITES documentation</li>
+                    <li>Captive-bred specimens require specific certificates from approved breeding facilities</li>
+                    <li>Microchipping or other permanent identification is mandatory</li>
+                </ul>
+
+                <h3>South African National Legislation</h3>
+                <p>Within South Africa, multiple legislative frameworks govern Palm Cockatoo keeping:</p>
+
+                <div class="highlight-box">
+                    <h3>National Environmental Management: Biodiversity Act (NEMBA)</h3>
+                    <p>All exotic species, including Palm Cockatoos, are regulated under NEMBA. Keepers must comply with permit requirements issued by the Department of Forestry, Fisheries and the Environment (DFFE). Specific permits include:</p>
+                    <ul>
+                        <li>Ordinary Permit for possession of listed species</li>
+                        <li>Rehabilitation Permit (if applicable)</li>
+                        <li>Breeding Permit for propagation activities</li>
+                        <li>Transport Permit for inter-provincial movement</li>
+                    </ul>
+                </div>
+
+                <h3>Provincial Regulations</h3>
+                <p>Each province maintains additional requirements that may include:</p>
+                <ul>
+                    <li>Registration with provincial nature conservation authorities</li>
+                    <li>Facility inspections and compliance certificates</li>
+                    <li>Mandatory record-keeping and reporting</li>
+                    <li>Specific housing and welfare standards</li>
+                    <li>Annual permit renewals and fees</li>
+                </ul>
+
+                <h3>Documentation Requirements</h3>
+                <p>Maintaining comprehensive documentation is not merely good practice—it is legally mandated. Essential records include:</p>
+                <ul>
+                    <li>Proof of legal acquisition (invoices, permits, CITES certificates)</li>
+                    <li>Microchip registration and veterinary health certificates</li>
+                    <li>Breeding records and chick registration</li>
+                    <li>Death records with veterinary confirmation</li>
+                    <li>Transfer documentation if selling or gifting birds</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-gavel"></i> Legal Compliance Warning</h4>
+                    <p>Operating without proper permits or failing to maintain required documentation can result in immediate confiscation of birds, substantial fines (up to R10 million under NEMBA), and imprisonment. Always consult with your provincial nature conservation office before acquiring Palm Cockatoos.</p>
+                </div>
+
+                <h3>Working with Authorities</h3>
+                <p>Establishing positive working relationships with conservation officials benefits both keepers and birds. Proactive compliance, transparent record-keeping, and willingness to participate in conservation initiatives demonstrate commitment to responsible aviculture.</p>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/GHvu3q9.jpeg" alt="CITES Documentation">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 5: Selecting Your Palm Cockatoo -->
+    <section id="ch5" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">05</div>
+            <h2 class="chapter-title">Selecting Your Palm Cockatoo</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Acquiring a Palm Cockatoo represents one of the most significant decisions an aviculturist will make. The difference between a healthy, well-socialised bird and one with underlying issues can determine years of success or heartbreak. Due diligence during the selection process is paramount.</p>
+
+                <h3>Source Evaluation</h3>
+                <p>Reputable sources for Palm Cockatoos in South Africa include:</p>
+                <ul>
+                    <li><strong>Established Breeders:</strong> Long-standing operations with documented breeding success, transparent practices, and willingness to provide ongoing support</li>
+                    <li><strong>Specialist Importers:</strong> Licensed operators with proven CITES compliance and quarantine facilities</li>
+                    <li><strong>Rehoming Situations:</strong> Occasionally experienced keepers retire from aviculture, offering mature birds with known histories</li>
+                    <li><strong>Rescue Organisations:</strong> Very rarely available, but worth monitoring for birds needing experienced homes</li>
+                </ul>
+
+                <h3>Health Assessment</h3>
+                <p>Before acquiring any Palm Cockatoo, insist upon:</p>
+                <ul>
+                    <li>Comprehensive veterinary examination by an avian specialist</li>
+                    <li>Psittacine Beak and Feather Disease (PBFD) testing</li>
+                    <li>Psittacosis (Chlamydophila psittaci) screening</li>
+                    <li>Polyomavirus testing</li>
+                    <li>Complete blood count and biochemistry panel</li>
+                    <li>Faecal examination for parasites and bacterial culture</li>
+                    <li>Radiographic evaluation if history suggests previous injury</li>
+                </ul>
+
+                <h3>Age and Sex Considerations</h3>
+                <p>Both age and sex influence suitability for different purposes:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Young Birds (6 months - 2 years)</h4>
+                        <p>Ideal for companion animals due to adaptability and bonding potential. Require extensive socialisation and training investment.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Mature Birds (3-10 years)</h4>
+                        <p>Best for breeding programs with established behaviour patterns. May require patience to adapt to new environments.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Male Specimens</h4>
+                        <p>Generally more visually striking with larger size and more pronounced cheek patches. Can be more territorial during breeding season.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Female Specimens</h4>
+                        <p>Often considered more tractable as companions. Require understanding of reproductive behaviours and potential egg-laying issues.</p>
+                    </div>
+                </div>
+
+                <h3>Behavioural Evaluation</h3>
+                <p>Observe potential acquisitions for:</p>
+                <ul>
+                    <li>Alertness and responsiveness to environment</li>
+                    <li>Appropriate vocalisation patterns</li>
+                    <li>Feather condition and preening behaviour</li>
+                    <li>Perching stability and foot health</li>
+                    <li>Appetite and food interest</li>
+                    <li>Interaction style with handlers</li>
+                    <li>Absence of stereotypic behaviours (pacing, feather plucking, self-mutilation)</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-handshake"></i> The Avian Luxe Recommendation</h3>
+                    <p>We strongly advocate for acquiring captive-bred specimens from South African breeders whenever possible. This supports local aviculture, reduces import stress, and provides access to birds already adapted to local conditions and potential pathogens.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/Gvv2AWc.jpeg" alt="Selecting a Healthy Palm Cockatoo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 6: Housing -->
+    <section id="ch6" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">06</div>
+            <h2 class="chapter-title">Housing: Cages and Aviaries</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Providing appropriate housing for Palm Cockatoos is arguably the most critical aspect of their care. These large, active, and intelligent birds require spacious, secure, and environmentally enriched living spaces that accommodate their physical needs and behavioural repertoire.</p>
+
+                <h3>Indoor Cage Specifications</h3>
+                <p>While indoor cages should never be the primary housing for Palm Cockatoos, they serve important functions for overnight security, quarantine, and temporary housing. Minimum specifications include:</p>
+                <ul>
+                    <li><strong>Dimensions:</strong> At least 2m wide × 1.5m deep × 2m high for single birds; significantly larger for pairs</li>
+                    <li><strong>Bar Spacing:</strong> 25-30mm to prevent head entrapment while allowing climbing</li>
+                    <li><strong>Bar Gauge:</strong> Minimum 4mm stainless steel to withstand powerful beak pressure</li>
+                    <li><strong>Construction:</strong> Welded joints with no accessible fasteners that could be dismantled</li>
+                    <li><strong>Security:</strong> Multiple locking mechanisms on all access points</li>
+                    <li><strong>Base:</strong> Solid, easy-to-clean tray with raised edges to contain debris</li>
+                </ul>
+
+                <h3>Outdoor Aviary Design</h3>
+                <p>Outdoor aviaries represent the gold standard for Palm Cockatoo housing in South Africa's suitable climates. Design considerations include:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Minimum Dimensions</h4>
+                        <p>4m wide × 3m deep × 3m high for a single bird; 6m × 4m × 3.5m for breeding pairs. Larger is always preferable.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Framework</h4>
+                        <p>Galvanised steel or aluminium construction with concrete foundations to prevent predator digging and ensure stability in high winds.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Mesh Specifications</h4>
+                        <p>Stainless steel mesh, 2mm gauge, 25mm × 25mm aperture. Avoid galvanised mesh which can cause zinc toxicity if chewed.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Roofing</h4>
+                        <p>Partial solid roofing (minimum 60%) for weather protection with remaining mesh for natural light and ventilation.</p>
+                    </div>
+                </div>
+
+                <h3>Environmental Control</h3>
+                <p>Maintaining appropriate environmental parameters is essential:</p>
+                <ul>
+                    <li><strong>Temperature:</strong> 18-28°C optimal range; never below 10°C or above 35°C for extended periods</li>
+                    <li><strong>Humidity:</strong> 50-70% relative humidity; critical for respiratory health and feather condition</li>
+                    <li><strong>Ventilation:</strong> Continuous fresh air exchange without draughts</li>
+                    <li><strong>Lighting:</strong> Natural daylight supplemented with full-spectrum UV lighting during winter months</li>
+                    <li><strong>Substrate:</strong> Concrete with drainage channels, or easily replaceable materials like washed river sand</li>
+                </ul>
+
+                <h3>Safety and Security</h3>
+                <p>Palm Cockatoos are escape artists and predator awareness is crucial:</p>
+                <ul>
+                    <li>Double-door entry systems (airlocks) to prevent escape</li>
+                    <li>Underground mesh barriers extending 50cm below surface</li>
+                    <li>Overhead protection from raptors and monkeys</li>
+                    <li>Secure locks on all access points—Palm Cockatoos can manipulate simple latches</li>
+                    <li>Regular inspection of mesh integrity and framework stability</li>
+                    <li>Isolation from potential stressors (barking dogs, busy roads, wild bird contact)</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Critical Safety Note</h4>
+                    <p>Palm Cockatoos possess beak strength capable of cracking hard nuts and manipulating metal fixtures. Regularly inspect all housing components for damage, and never underestimate their problem-solving abilities. A compromised enclosure can result in escape, injury, or predation.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/5LtKMII.jpeg" alt="Premium Aviary Design">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 7: Perch Requirements -->
+    <section id="ch7" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">07</div>
+            <h2 class="chapter-title">Perch Requirements and Specifications</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Perches are far more than simple resting places for Palm Cockatoos—they are essential tools for foot health, exercise, behavioural expression, and environmental navigation. Poor perch selection and placement can lead to arthritis, bumblefoot, muscle atrophy, and behavioural problems.</p>
+
+                <h3>Natural Branch Selection</h3>
+                <p>South African aviculturists have access to excellent native hardwoods suitable for Palm Cockatoo perches:</p>
+                <ul>
+                    <li><strong>Acacia species:</strong> Durable, naturally antimicrobial, varying diameters available</li>
+                    <li><strong>Olea europaea (Wild Olive):</strong> Hard, long-lasting, safe if chewed</li>
+                    <li><strong>Harpephyllum caffrum (Wild Plum):</strong> Good diameter variation, native availability</li>
+                    <li><strong>Ekebergia capensis (Cape Ash):</strong> Smooth bark option for foot variety</li>
+                    <li><strong>Avoid:</strong> Poisonous species including Oleander, Yew, and Black Locust</li>
+                </ul>
+
+                <h3>Diameter and Texture Variation</h3>
+                <p>Providing multiple perch diameters (3-8cm) exercises different foot muscles and prevents pressure sores. Texture variation between rough bark and smooth wood surfaces promotes natural wear of nails and beak.</p>
+
+                <h3>Placement Strategy</h3>
+                <p>Strategic perch placement encourages natural movement patterns:</p>
+                <ul>
+                    <li>High perches (2m+) for roosting and security</li>
+                    <li>Mid-level perches for feeding and social interaction</li>
+                    <li>Low perches for ground-foraging behaviour</li>
+                    <li>Angled perches for climbing exercise</li>
+                    <li>Swinging perches for balance development</li>
+                    <li>Ensure no perch is directly above food or water to prevent contamination</li>
+                </ul>
+
+                <h3>Specialised Perch Types</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Rope Perches</h4>
+                        <p>Natural cotton or sisal rope perches provide foot-friendly surfaces and climbing opportunities. Inspect regularly for fraying and replace before threads become hazardous.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Platform Perches</h4>
+                        <p>Flat wooden platforms (30cm × 30cm minimum) allow foot rest and accommodate the bird's large size comfortably. Essential for older birds or those with foot issues.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Heated Perches</h4>
+                        <p>Thermoperches provide warmth during cold Highveld winters. Ensure cords are protected from chewing and thermostats function correctly.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Shower Perches</h4>
+                        <p>Suction-cup or clamp-style perches for bathroom use encourage natural bathing behaviour. Choose models rated for large cockatoo weight.</p>
+                    </div>
+                </div>
+
+                <h3>Maintenance and Hygiene</h3>
+                <p>Perches require regular maintenance to prevent bacterial and fungal buildup:</p>
+                <ul>
+                    <li>Daily removal of droppings and food debris</li>
+                    <li>Weekly scrubbing with avian-safe disinfectant (F10 SC or similar)</li>
+                    <li>Monthly replacement of rope perches or natural branches showing wear</li>
+                    <li>Quarterly rotation of perch positions to encourage environmental exploration</li>
+                    <li>Annual replacement of all wooden perches to prevent internal bacterial colonisation</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-lightbulb"></i> Pro Tip from Avian Luxe</h3>
+                    <p>Collect fallen branches after storms from safe, pesticide-free areas. Soak in diluted bleach solution (1:100) for 24 hours, rinse thoroughly, and dry completely before installation. This provides cost-effective, environmentally enriching perch material while reducing waste.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/bc2m1Vr.jpeg" alt="Natural Perch Setup">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 8: Environmental Enrichment -->
+    <section id="ch8" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">08</div>
+            <h2 class="chapter-title">Environmental Enrichment and Toys</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Palm Cockatoos are exceptionally intelligent birds with complex cognitive needs. Without adequate mental stimulation, they quickly develop behavioural pathologies including feather destructive behaviour, stereotypic rocking, excessive screaming, and self-mutilation. Environmental enrichment is not optional—it is essential welfare.</p>
+
+                <h3>Categories of Enrichment</h3>
+                <p>Effective enrichment programs address multiple behavioural needs:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Foraging Enrichment</h4>
+                        <p>Simulates natural food-seeking behaviours. Use puzzle feeders, wrapped food items, hidden treats in destructible containers, and foraging trays with safe substrates like shredded paper or untreated wood chips.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Destructive Enrichment</h4>
+                        <p>Allows natural chewing and shredding behaviours. Provide untreated softwoods, palm fronds, cardboard boxes, telephone directories, and natural fibre mats. Rotation prevents habituation.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Manipulative Enrichment</h4>
+                        <p>Challenges problem-solving abilities. Stainless steel puzzles, acrylic foraging toys with moving parts, and safe hardware items (large nuts and bolts) engage cognitive functions.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Social Enrichment</h4>
+                        <p>Addresses flocking instincts. Interaction with human caretakers, visual contact with other birds (if appropriate), and recorded audio of conspecific vocalisations prevent isolation stress.</p>
+                    </div>
+                </div>
+
+                <h3>Toy Safety Considerations</h3>
+                <p>Palm Cockatoos' powerful beaks demand rigorous toy safety standards:</p>
+                <ul>
+                    <li><strong>Materials:</strong> Untreated hardwoods, vegetable-tanned leather, 100% cotton rope, stainless steel hardware</li>
+                    <li><strong>Avoid:</strong> Zinc-coated metals, lead weights, toxic woods, synthetic fibres that can cause crop impaction</li>
+                    <li><strong>Construction:</strong> All components must be large enough to prevent swallowing; no small removable parts</li>
+                    <li><strong>Inspection:</strong> Daily examination for damage; immediate removal of compromised toys</li>
+                    <li><strong>Rotation:</strong> Weekly rotation of available toys to maintain novelty and interest</li>
+                </ul>
+
+                <h3>DIY Enrichment Ideas</h3>
+                <p>Cost-effective enrichment using locally available materials:</p>
+                <ul>
+                    <li>Pine cones stuffed with treats and wrapped in palm leaves</li>
+                    <li>Cardboard boxes with multiple entry holes containing foraging items</li>
+                    <li>Natural fibre baskets filled with shredded paper and hidden nuts</li>
+                    <li>Untreated wooden spoons and kitchen utensils for manipulation</li>
+                    <li>Large macadamia nuts in shell (excellent beak exercise)</li>
+                    <li>Fresh branches with leaves for stripping and chewing</li>
+                </ul>
+
+                <h3>Environmental Complexity</h3>
+                <p>Beyond toys, the entire enclosure should provide environmental complexity:</p>
+                <ul>
+                    <li>Variable perch heights and positions requiring navigation</li>
+                    <li>Visual barriers and partial enclosures creating "rooms" within aviaries</li>
+                    <li>Natural sunlight and weather variation (in protected outdoor aviaries)</li>
+                    <li>Substrate variation between concrete, grass, and foraging areas</li>
+                    <li>Water features for bathing and splashing (changed daily)</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-brain"></i> Behavioural Health Warning</h4>
+                    <p>Signs of insufficient enrichment include excessive screaming, feather plucking, repetitive pacing, and self-mutilation. These behaviours indicate urgent welfare compromise requiring immediate intervention. Consult an avian behaviourist if such signs appear.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/3Mh7JNu.jpeg" alt="Enrichment Activities">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 9: Dietary Requirements -->
+    <section id="ch9" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">09</div>
+            <h2 class="chapter-title">Dietary Requirements and Nutrition</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Proper nutrition forms the foundation of Palm Cockatoo health, longevity, and reproductive success. Their specialised dietary needs reflect their evolution as hard-seed predators in tropical forests, requiring significant fat and protein compared to many other parrot species.</p>
+
+                <h3>Core Diet Components</h3>
+                <p>A balanced Palm Cockatoo diet consists of:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Palm Nuts and Large Seeds</h4>
+                        <p>40-50% of diet. Macadamia nuts, walnuts, Brazil nuts, almonds, and palm kernels provide essential fatty acids. Must be fresh, human-grade, and stored refrigerated to prevent rancidity.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Pelleted Base</h4>
+                        <p>20-30% of diet. High-quality, low-colourant pellets formulated for large cockatoos (Harrison's, Roudybush, or Vetafarm). Provides balanced vitamins and minerals.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Fresh Produce</h4>
+                        <p>20-30% of diet. Dark leafy greens, orange vegetables, berries, and tropical fruits. Provides phytonutrients, hydration, and foraging enrichment.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Protein Sources</h4>
+                        <p>5-10% of diet. Cooked legumes, sprouted seeds, occasional hard-boiled egg or lean cooked chicken. Critical during breeding and moulting.</p>
+                    </div>
+                </div>
+
+                <h3>Feeding Schedule and Portions</h3>
+                <p>Adult Palm Cockatoos typically consume 10-15% of body weight daily. Recommended feeding protocol:</p>
+                <ul>
+                    <li><strong>Morning (7-8 AM):</strong> Fresh produce and sprouted seeds</li>
+                    <li><strong>Midday (12-1 PM):</strong> Pellet base with vegetable chop</li>
+                    <li><strong>Evening (5-6 PM):</strong> Nut mix (primary calorie source)</li>
+                    <li><strong>Remove uneaten fresh food after 4 hours</strong> to prevent spoilage</li>
+                    <li><strong>Adjust portions</strong> based on body condition, activity level, and seasonal needs</li>
+                </ul>
+
+                <h3>Seasonal Variations</h3>
+                <p>Dietary needs fluctuate throughout the year:</p>
+                <ul>
+                    <li><strong>Breeding Season:</strong> Increase protein (15%) and calcium-rich foods</li>
+                    <li><strong>Moult:</strong> Boost omega fatty acids and amino acids for feather production</li>
+                    <li><strong>Winter:</strong> Slightly higher fat content for thermoregulation</li>
+                    <li><strong>Juvenile Growth:</strong> Higher protein (18%) for development</li>
+                    <li><strong>Obesity Management:</strong> Reduce nuts, increase vegetables and exercise</li>
+                </ul>
+
+                <h3>Food Preparation and Storage</h3>
+                <p>Proper handling prevents nutritional degradation and bacterial contamination:</p>
+                <ul>
+                    <li>Store nuts in refrigerator or freezer to prevent rancidity</li>
+                    <li>Wash all produce thoroughly; organic preferred to reduce pesticide exposure</li>
+                    <li>Prepare fresh chop every 2-3 days; freeze portions for convenience</li>
+                    <li>Discard any food showing mould, unusual odour, or pest contamination</li>
+                    <li>Use stainless steel or ceramic bowls; avoid plastic which harbours bacteria</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-apple-alt"></i> The Avian Luxe Nutrition Principle</h3>
+                    <p>Variety is the cornerstone of Palm Cockatoo nutrition. No single food item should constitute more than 30% of the diet. Rotate nut types, vegetables, and protein sources weekly to ensure comprehensive nutrient intake and prevent selective feeding.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/lcmMThx.jpeg" alt="Nutritious Palm Cockatoo Diet">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 10: Safe and Toxic Foods -->
+    <section id="ch10" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">10</div>
+            <h2 class="chapter-title">Safe Foods and Toxic Foods</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Knowledge of safe and toxic foods is literally life-saving for Palm Cockatoos. Their curious nature and powerful beaks mean they will investigate and potentially consume dangerous substances if accessible. This chapter provides definitive guidance on what to offer and what to absolutely avoid.</p>
+
+                <h3>Absolutely Toxic Foods</h3>
+                <p>These substances can cause severe illness or death and must never be offered:</p>
+                <ul>
+                    <li><strong>Avocado (Persea americana):</strong> Contains persin; causes respiratory distress and cardiac failure</li>
+                    <li><strong>Chocolate:</strong> Theobromine toxicity affects cardiac and nervous systems</li>
+                    <li><strong>Caffeine:</strong> Coffee, tea, energy drinks; causes hyperactivity, cardiac arrhythmia, death</li>
+                    <li><strong>Alcohol:</strong> Even small amounts cause liver failure and neurological damage</li>
+                    <li><strong>Salt:</strong> Excessive sodium leads to electrolyte imbalance and kidney damage</li>
+                    <li><strong>Onion and Garlic:</strong> Cause Heinz body anaemia in birds</li>
+                    <li><strong>Fruit Seeds/Pits:</strong> Apple seeds, cherry pits, apricot pits contain cyanogenic compounds</li>
+                    <li><strong>Rhubarb:</strong> High oxalic acid content causes kidney damage</li>
+                    <li><strong>Mushrooms:</strong> Many varieties toxic; difficult to distinguish safe from dangerous</li>
+                    <li><strong>Raw Dried Beans:</strong> Phytohaemagglutinin causes severe digestive upset</li>
+                    <li><strong>Nutmeg:</strong> Myristicin toxicity causes neurological symptoms</li>
+                    <li><strong>Xylitol:</strong> Artificial sweetener causes hypoglycaemia and liver failure</li>
+                </ul>
+
+                <h3>Safe Foods List</h3>
+                <p>These foods can be offered regularly as part of a balanced diet:</p>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Vegetables</h4>
+                        <p>Dark leafy greens (kale, spinach, collards), carrots, sweet potato, pumpkin, butternut, broccoli, cauliflower, peppers, corn, peas, green beans.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Fruits</h4>
+                        <p>Apple (no seeds), banana, berries, melon, papaya, mango, pomegranate, guava, grapes, citrus (moderate amounts).</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Grains and Legumes</h4>
+                        <p>Cooked brown rice, quinoa, barley, oats, lentils, chickpeas, mung beans (sprouted preferred).</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Nuts (Unsalted, Raw)</h4>
+                        <p>Macadamia, Brazil, walnut, almond, pecan, pistachio, hazelnut, cashew (limited due to high fat).</p>
+                    </div>
+                </div>
+
+                <h3>Foods to Limit or Avoid</h3>
+                <p>These foods are not immediately toxic but can cause problems with excessive consumption:</p>
+                <ul>
+                    <li><strong>Iceberg Lettuce:</strong> Minimal nutritional value; can cause diarrhoea</li>
+                    <li><strong>Spinach (excessive):</strong> Oxalates may bind calcium if overfed</li>
+                    <li><strong>Peanuts:</strong> Risk of aflatoxin contamination; use human-grade only</li>
+                    <li><strong>Dairy Products:</strong> Birds lack lactase enzyme; causes digestive upset</li>
+                    <li><strong>Processed Foods:</strong> High salt, sugar, and preservative content</li>
+                    <li><strong>Fried Foods:</strong> Excessive fat and potential for acrylamide toxicity</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-skull-crossbones"></i> Emergency Protocol</h4>
+                    <p>If you suspect your Palm Cockatoo has consumed a toxic substance, immediately contact your avian veterinarian or the Animal Poison Helpline (South Africa: 082 446 8946). Do not induce vomiting unless specifically instructed by a professional. Time is critical in toxicological emergencies.</p>
+                </div>
+
+                <h3>South African-Specific Considerations</h3>
+                <p>Local plants and food customs require awareness:</p>
+                <ul>
+                    <li><strong>Amarillys, Clivia, and Agapanthus:</strong> Common garden plants toxic to birds</li>
+                    <li><strong>Castor Oil Plant (Ricinus communis):</strong> Extremely toxic; remove from aviary vicinity</li>
+                    <li><strong>Boerewors and Biltong:</strong> High salt content; never offer to birds</li>
+                    <li><strong>Rooibos Tea:</strong> Caffeine-free and safe in moderation; avoid added flavours</li>
+                    <li><strong>Indigenous Fruits:</strong> Research before offering; some marula or mobola plum may be safe in moderation, but always verify toxicity data</li>
+                    <li><strong>Pesticide Exposure:</strong> South African agricultural areas may use organophosphates; thoroughly wash all produce or choose organic</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-shield-alt"></i> The Avian Luxe Safety Protocol</h3>
+                    <p>When in doubt, leave it out. If you cannot definitively confirm a food's safety for Palm Cockatoos, do not offer it. Maintain a current list of toxic plants and foods prominently displayed in your aviary for all caretakers and visitors.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/6sUK50w.jpeg" alt="Safe Foods for Palm Cockatoos">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 11: Supplements -->
+    <section id="ch11" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">11</div>
+            <h2 class="chapter-title">Supplements and Nutritional Support</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>While a well-formulated diet should provide most nutritional requirements, specific life stages, health conditions, and environmental factors necessitate targeted supplementation. Understanding when and how to supplement prevents both deficiencies and dangerous overdoses.</p>
+
+                <h3>When Supplementation is Necessary</h3>
+                <p>Supplementation becomes critical during:</p>
+                <ul>
+                    <li><strong>Breeding Season:</strong> Increased calcium, vitamin D3, and protein demands</li>
+                    <li><strong>Moult:</strong> Enhanced amino acids, biotin, and omega fatty acids for feather production</li>
+                    <li><strong>Juvenile Development:</strong> Higher protein and mineral needs for bone and muscle growth</li>
+                    <li><strong>Illness Recovery:</strong> Targeted support for immune function and tissue repair</li>
+                    <li><strong>Stress Periods:</strong> Transportation, environmental changes, or social disruption</li>
+                    <li><strong>Old Age:</strong> Joint support, digestive aids, and immune boosters</li>
+                </ul>
+
+                <h3>Essential Supplements</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Calcium and Vitamin D3</h4>
+                        <p>Critical for breeding hens and growing chicks. Use calcium carbonate or gluconate with D3 for absorption. Avoid overdose which causes renal mineralisation.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Omega Fatty Acids</h4>
+                        <p>Flaxseed oil, hemp seed oil, or fish oil (avian-specific) support skin, feather, and cardiovascular health. Source cold-pressed, refrigerated products.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Probiotics</h4>
+                        <p>Beneficial bacteria (Lactobacillus, Bifidobacterium) support digestive health, especially after antibiotic treatment or dietary changes.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Vitamin A</h4>
+                        <p>Essential for respiratory and immune health. Beta-carotene (precursor) is safer than preformed vitamin A which can be toxic in excess.</p>
+                    </div>
+                </div>
+
+                <h3>Administration Methods</h3>
+                <p>Effective delivery ensures proper dosage:</p>
+                <ul>
+                    <li><strong>Water-Soluble:</strong> Add to drinking water; ensure fresh preparation daily and monitor consumption</li>
+                    <li><strong>Food Coating:</strong> Lightly mist onto pellets or chop; prevents selective eating</li>
+                    <li><strong>Direct Administration:</strong> Via syringe for critical care; requires training and patience</li>
+                    <li><strong>Natural Sources:</strong> Red palm oil (vitamin E and carotenoids), spirulina (B-vitamins), bee pollen (trace minerals)</li>
+                </ul>
+
+                <h3>South African Product Availability</h3>
+                <p>Quality supplements available locally include:</p>
+                <ul>
+                    <li><strong>Vetafarm:</strong> Australian brand widely distributed; excellent calcium and vitamin formulations</li>
+                    <li><strong>Avi-Plus:</strong> South African manufactured; tailored for local conditions</li>
+                    <li><strong>Nekton:</strong> German precision supplements; comprehensive vitamin ranges</li>
+                    <li><strong>Prime:</strong> Canadian formulation; excellent for feather health</li>
+                    <li><strong>Local bee pollen and spirulina:</strong> Support South African producers while providing natural nutrition</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Overdose Risk</h4>
+                    <p>Fat-soluble vitamins (A, D, E, K) accumulate in body tissues and can reach toxic levels. Never exceed manufacturer recommendations, and consult your avian veterinarian before beginning any supplementation regimen. More is not better.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/V0kc283.jpeg" alt="Nutritional Supplements">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 12: Water Requirements -->
+    <section id="ch12" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">12</div>
+            <h2 class="chapter-title">Water Requirements and Quality</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Water is the most critical nutrient for Palm Cockatoos, yet it is frequently the most neglected aspect of husbandry. In South Africa's varied climate, ensuring constant access to clean, fresh water requires vigilance and understanding of avian hydration needs.</p>
+
+                <h3>Daily Water Consumption</h3>
+                <p>Adult Palm Cockatoos consume 30-50ml per 100g body weight daily, increasing significantly in hot weather or during breeding. A 1kg bird may drink 300-500ml daily, with additional water from fresh foods.</p>
+
+                <h3>Water Quality Standards</h3>
+                <p>Not all water is suitable for Palm Cockatoos:</p>
+                <ul>
+                    <li><strong>Chlorine and Chloramine:</strong> Municipal tap water may contain levels harmful to avian kidneys; allow standing 24 hours or use dechlorinator</li>
+                    <li><strong>Heavy Metals:</strong> Old pipes may leach lead or copper; test water if unsure</li>
+                    <li><strong>Bacterial Contamination:</strong> Borehole water requires regular testing for E. coli and other pathogens</li>
+                    <li><strong>pH Balance:</strong> Ideal range 6.5-7.5; extreme acidity or alkalinity affects digestion</li>
+                    <li><strong>Temperature:</strong> Room temperature preferred; avoid icy water in winter</li>
+                </ul>
+
+                <h3>Bathing Facilities</h3>
+                <p>Bathing is essential for feather health, skin condition, and psychological wellbeing:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Shallow Dishes</h4>
+                        <p>Large, stable ceramic or stainless steel dishes (30cm diameter) allow full bathing. Change water immediately after use to prevent bacterial growth.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Misting Systems</h4>
+                        <p>Fine mist sprays simulate rainforest conditions. Install timer-controlled systems for consistent humidity, especially in dry Highveld winters.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Shower Perches</h4>
+                        <p>Allow birds to join human showers (using non-toxic, bird-safe showerheads). Excellent bonding opportunity and thorough cleaning.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Outdoor Rain Exposure</h4>
+                        <p>Protected outdoor aviaries allow natural rain bathing. Ensure birds can retreat to dry areas and avoid chilling in cold weather.</p>
+                    </div>
+                </div>
+
+                <h3>Water Container Management</h3>
+                <p>Prevent contamination through rigorous hygiene:</p>
+                <ul>
+                    <li><strong>Refresh Frequency:</strong> Replace drinking water minimum twice daily; more often in hot weather</li>
+                    <li><strong>Cleaning Protocol:</strong> Scrub with bottle brush and avian-safe disinfectant daily; rinse thoroughly</li>
+                    <li><strong>Material Selection:</strong> Stainless steel or ceramic; avoid plastic which scratches and harbours bacteria</li>
+                    <li><strong>Positioning:</strong> Multiple stations at different heights; never directly under perches</li>
+                    <li><strong>Winter Considerations:</strong> Prevent freezing in unheated facilities; heated water dishes may be necessary</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-tint"></i> Hydration Monitoring</h3>
+                    <p>Monitor droppings for signs of dehydration: dark, concentrated urates and reduced fecal volume indicate insufficient water intake. Offer water-rich foods (melon, cucumber, soaked sprouts) during hot spells or illness recovery.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/xHDqNpb.jpeg" alt="Water and Bathing">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 13: Daily Care -->
+    <section id="ch13" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">13</div>
+            <h2 class="chapter-title">Daily Care and Maintenance Routines</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Consistency and attention to detail in daily husbandry form the backbone of successful Palm Cockatoo keeping. Establishing efficient routines ensures nothing is overlooked while allowing time for meaningful interaction and observation.</p>
+
+                <h3>Morning Routine (7:00 - 9:00 AM)</h3>
+                <ul>
+                    <li><strong>Visual Inspection:</strong> Check each bird's posture, activity level, and droppings before disturbing</li>
+                    <li><strong>Food Removal:</strong> Discard overnight fresh food; clean food bowls</li>
+                    <li><strong>Fresh Water:</strong> Replace all water sources with clean, room-temperature water</li>
+                    <li><strong>Morning Feeding:</strong> Offer fresh produce and sprouted seeds</li>
+                    <li><strong>Spot Cleaning:</strong> Remove overnight droppings and debris from perches and floors</li>
+                    <li><strong>Enrichment Check:</strong> Inspect toys for damage; rotate or replace as needed</li>
+                </ul>
+
+                <h3>Midday Routine (12:00 - 2:00 PM)</h3>
+                <ul>
+                    <li><strong>Observation Period:</strong> Spend 30 minutes minimum observing behaviour, appetite, and interactions</li>
+                    <li><strong>Second Feeding:</strong> Offer pellet base and vegetable chop</li>
+                    <li><strong>Water Refresh:</strong> Replace water if contaminated; mist aviary if weather is hot</li>
+                    <li><strong>Social Interaction:</strong> Training sessions, talking, or supervised out-of-cage time</li>
+                </ul>
+
+                <h3>Evening Routine (5:00 - 7:00 PM)</h3>
+                <ul>
+                    <li><strong>Final Feeding:</strong> Provide nut mix (primary caloric intake)</li>
+                    <li><strong>Thorough Cleaning:</strong> Remove all fresh food residue; scrub bowls</li>
+                    <li><strong>Security Check:</strong> Verify all locks, latches, and enclosure integrity</li>
+                    <li><strong>Predator Proofing:</strong> Ensure no access points for nocturnal threats</li>
+                    <li><strong>Weather Protection:</strong> Close weather panels if cold or stormy conditions expected</li>
+                    <li><strong>Documentation:</strong> Record feed consumption, behavioural notes, and any concerns</li>
+                </ul>
+
+                <h3>Weekly Tasks</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Deep Cleaning</h4>
+                        <p>Scrub all surfaces with F10 SC or equivalent avian-safe disinfectant. Steam clean concrete floors. Replace substrate completely.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Perch Rotation</h4>
+                        <p>Remove, clean, and reposition all perches. Replace worn or soiled natural branches. Inspect hardware for rust or damage.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Toy Audit</h4>
+                        <p>Remove all toys for inspection. Discard damaged items. Soak and scrub reusable components. Introduce new enrichment items.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Inventory Check</h4>
+                        <p>Assess food supplies, supplement stocks, cleaning materials, and emergency equipment. Reorder as needed to maintain reserves.</p>
+                    </div>
+                </div>
+
+                <h3>Monthly Tasks</h3>
+                <ul>
+                    <li>Weigh all birds and record body condition scores</li>
+                    <li>Trim nails and beak if necessary (or schedule veterinary grooming)</li>
+                    <li>Inspect enclosure mesh and framework for damage or wear</li>
+                    <li>Review and update veterinary records and permits</li>
+                    <li>Deep clean and disinfect all food storage containers</li>
+                    <li>Test water quality if using non-municipal sources</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-clipboard-check"></i> The Avian Luxe Daily Checklist</h3>
+                    <p>Create a laminated daily checklist posted at your aviary entrance. Include all routine tasks plus spaces for behavioural observations and health notes. This simple tool prevents oversight and creates valuable long-term records.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/OtbAPtE.jpeg" alt="Daily Care Routine">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 14: Grooming -->
+    <section id="ch14" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">14</div>
+            <h2 class="chapter-title">Grooming Requirements</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Regular grooming maintains Palm Cockatoo health, prevents injury, and provides opportunities for positive human interaction. While many grooming needs are met through proper diet and environment, some require human intervention.</p>
+
+                <h3>Beak Maintenance</h3>
+                <p>The Palm Cockatoo's massive beak grows continuously and requires natural wear:</p>
+                <ul>
+                    <li><strong>Natural Wear:</strong> Provide hard nuts, wooden toys, and mineral blocks for self-maintenance</li>
+                    <li><strong>Overgrowth Signs:</strong> Difficulty eating, asymmetry, or flaking indicates veterinary attention needed</li>
+                    <li><strong>Professional Trimming:</strong> Only qualified avian veterinarians should trim beaks; improper technique causes permanent damage</li>
+                    <li><strong>Trauma Care:</strong> Beak injuries require immediate veterinary intervention; birds cannot eat with damaged beaks</li>
+                </ul>
+
+                <h3>Nail Care</h3>
+                <p>Overgrown nails impair perching and can cause injury:</p>
+                <ul>
+                    <li><strong>Natural Filing:</strong> Rough-textured perches and concrete platforms help maintain appropriate length</li>
+                    <li><strong>Trimming Frequency:</strong> Every 2-3 months typically; monitor individual growth rates</li>
+                    <li><strong>Technique:</strong> Use sharp, avian-specific nail clippers; avoid cutting into the quick (blood vessel)</li>
+                    <li><strong>Styptic Powder:</strong> Always have on hand to stop bleeding if quick is accidentally cut</li>
+                    <li><strong>Professional Grooming:</strong> If uncomfortable, schedule with avian veterinarian or experienced groomer</li>
+                </ul>
+
+                <h3>Feather Care</h3>
+                <p>Healthy feathers reflect overall wellbeing:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Bathing</h4>
+                        <p>Daily access to bathing opportunities maintains feather condition. Natural oils distribute through preening after wetting.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Preening Assistance</h4>
+                        <p>Birds cannot reach head feathers; gentle scratching during bonding sessions helps remove sheaths from new pin feathers.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Misting</h4>
+                        <p>Fine mist sprays encourage natural preening behaviour and help control dust. Use filtered water to prevent mineral deposits on feathers.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Feather Damage</h4>
+                        <p>Broken or blood feathers require immediate attention. Do not attempt removal without veterinary guidance—improper handling can cause fatal hemorrhage.</p>
+                    </div>
+                </div>
+
+                <h3>Wing and Tail Feathers</h3>
+                <p>Flight feather management requires careful consideration:</p>
+                <ul>
+                    <li><strong>Flight Restriction:</strong> Wing clipping is controversial; if necessary, have veterinarian perform to avoid injury</li>
+                    <li><strong>Moult Monitoring:</strong> Track feather replacement to identify abnormal patterns</li>
+                    <li><strong>Blood Feathers:</strong> New growing feathers with blood supply; extremely vulnerable to trauma</li>
+                    <li><strong>Feather Plucking:</strong> Sign of serious physical or psychological distress; requires veterinary investigation, never punishment</li>
+                </ul>
+
+                <h3>Skin and Cere Care</h3>
+                <p>Monitor for signs of health issues:</p>
+                <ul>
+                    <li><strong>Cere Colour:</strong> Should be clean and appropriately pigmented; discharge or colour changes indicate infection</li>
+                    <li><strong>Nares:</strong> Clear and open; any blockage or discharge requires veterinary attention</li>
+                    <li><strong>Skin Condition:</strong> Visible skin should be healthy pink; flaking, lesions, or parasites need treatment</li>
+                    <li><strong>Ear Canals:</strong> Check for wax buildup or infection signs during regular handling</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-hand-paper"></i> Handling Caution</h4>
+                    <p>Palm Cockatoos possess incredibly powerful beaks capable of causing severe injury. Always use positive reinforcement for voluntary participation in grooming. Forced restraint creates fear and aggression, damaging the human-bird bond and creating dangerous situations.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/mMi7vq4.jpeg" alt="Grooming and Care">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 15: Behavioural Psychology -->
+    <section id="ch15" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">15</div>
+            <h2 class="chapter-title">Behavioural Psychology and Training</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Understanding Palm Cockatoo psychology is essential for developing cooperative relationships and preventing behavioural problems. These highly intelligent birds possess cognitive abilities comparable to young children, requiring sophisticated interaction approaches.</p>
+
+                <h3>Cognitive Capabilities</h3>
+                <p>Palm Cockatoos demonstrate remarkable mental abilities:</p>
+                <ul>
+                    <li><strong>Problem Solving:</strong> Tool use in wild populations; complex puzzle-solving in captivity</li>
+                    <li><strong>Object Permanence:</strong> Understanding that objects continue to exist when out of sight</li>
+                    <li><strong>Causal Reasoning:</strong> Connecting actions with consequences</li>
+                    <li><strong>Social Learning:</strong> Acquiring behaviours through observation of conspecifics and humans</li>
+                    <li><strong>Communication:</strong> Context-specific vocalisations and body language with nuanced meaning</li>
+                    <li><strong>Emotional Intelligence:</strong> Recognising and responding to human emotional states</li>
+                </ul>
+
+                <h3>Positive Reinforcement Training</h3>
+                <p>The only ethical and effective training methodology for Palm Cockatoos:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Clicker Training</h4>
+                        <p>Uses a distinct sound to mark desired behaviours, bridging the gap between action and reward. Highly effective for shaping complex behaviours.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Target Training</h4>
+                        <p>Teaching the bird to touch a target stick with its beak. Foundation behaviour for stationing, medical examinations, and voluntary weighing.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Shaping</h4>
+                        <p>Gradually building complex behaviours through successive approximations. Break desired behaviours into small, achievable steps.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Capture Training</h4>
+                        <p>Rewarding naturally occurring desirable behaviours to increase their frequency. Excellent for encouraging quiet vocalisations or calm postures.</p>
+                    </div>
+                </div>
+
+                <h3>Common Behavioural Challenges</h3>
+                <p>Proactive management prevents problem development:</p>
+                <ul>
+                    <li><strong>Excessive Screaming:</strong> Usually attention-seeking; ignore unwanted vocalisations, reward quiet periods, ensure adequate enrichment</li>
+                    <li><strong>Aggression:</strong> Often fear-based or hormonal; never punish, identify triggers, modify environment</li>
+                    <li><strong>Destructive Behaviour:</strong> Normal if directed at appropriate items; provide ample chewing outlets</li>
+                    <li><strong>Regurgitation:</strong> Hormonal or bonding behaviour; discourage by avoiding trigger interactions</li>
+                    <li><strong>Stereotypic Behaviours:</strong> Repetitive, purposeless actions indicating severe welfare compromise; requires immediate professional intervention</li>
+                </ul>
+
+                <h3>Training Session Guidelines</h3>
+                <p>Maximise learning while maintaining positive associations:</p>
+                <ul>
+                    <li><strong>Duration:</strong> 10-15 minutes maximum; multiple short sessions outperform single long sessions</li>
+                    <li><strong>Timing:</strong> Conduct when bird is alert but not hungry or tired</li>
+                    <li><strong>Rewards:</strong> High-value treats (macadamia nut pieces, palm seeds) reserved exclusively for training</li>
+                    <li><strong>Consistency:</strong> All family members use identical cues and reward criteria</li>
+                    <li><strong>Patience:</strong> Never rush or force; end sessions on a positive note</li>
+                    <li><strong>Documentation:</strong> Record progress to identify patterns and celebrate achievements</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-graduation-cap"></i> The Avian Luxe Training Philosophy</h3>
+                    <p>Training is not about dominance or control—it is about communication. A well-trained Palm Cockatoo is a mentally stimulated, confident bird with a rich vocabulary of cooperative behaviours. Every interaction is a training opportunity; ensure each one strengthens your bond.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/YBZ1zTM.jpeg" alt="Training Session">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 16: Socialisation -->
+    <section id="ch16" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">16</div>
+            <h2 class="chapter-title">Socialisation and Bonding</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Palm Cockatoos are profoundly social creatures whose psychological wellbeing depends on meaningful relationships. Whether bonding with human caretakers or conspecific partners, understanding social dynamics prevents heartbreak and behavioural pathology.</p>
+
+                <h3>Human-Bird Bonding</h3>
+                <p>Developing trust with your Palm Cockatoo requires patience and consistency:</p>
+                <ul>
+                    <li><strong>Respect Boundaries:</strong> Allow the bird to approach you; never force interaction</li>
+                    <li><strong>Consistent Presence:</strong> Daily interaction, even if brief, builds security</li>
+                    <li><strong>Positive Associations:</strong> Pair your presence with favourite foods and activities</li>
+                    <li><strong>Body Language Literacy:</strong> Learn to read crest position, pupil dilation, and posture to understand emotional state</li>
+                    <li><strong>Shared Activities:</strong> Eating together, training, and gentle grooming strengthen bonds</li>
+                    <li><strong>Voice Communication:</strong> Talk to your bird regularly; they recognise individual voices and respond to tone</li>
+                </ul>
+
+                <h3>Pair Bonding Considerations</h3>
+                <p>Breeding pairs require careful introduction and management:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Introduction Protocol</h4>
+                        <p>Begin with side-by-side housing allowing visual and vocal contact without physical access. Gradually increase proximity over weeks before supervised face-to-face meetings.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Age Compatibility</h4>
+                        <p>Pairs of similar age typically bond most successfully. Introducing young birds to established adults often results in aggression or submission stress.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Seasonal Timing</h4>
+                        <p>Introduce outside breeding season when hormonal aggression is minimised. Monitor closely for signs of compatibility versus conflict.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Bond Indicators</h4>
+                        <p>Positive signs include mutual preening, food sharing, synchronized activity, and peaceful roosting proximity. Aggression requires immediate separation.</p>
+                    </div>
+                </div>
+
+                <h3>Preventing Pair Bonding with Humans</h3>
+                <p>Single birds may inappropriately bond to human caretakers, causing behavioural issues:</p>
+                <ul>
+                    <li><strong>Avoid Sexual Stimulation:</strong> Do not pet below the neck or encourage regurgitation behaviour</li>
+                    <li><strong>Multiple Caretakers:</strong> Ensure interaction with several family members prevents over-attachment</li>
+                    <li><strong>Consistent Boundaries:</strong> Maintain clear, predictable interaction patterns</li>
+                    <li><strong>Environmental Enrichment:</strong> Mental stimulation reduces obsessive focus on human companions</li>
+                    <li><strong>Seasonal Management:</strong> Reduce daylight hours and remove nesting triggers during hormonal periods</li>
+                </ul>
+
+                <h3>Socialisation with Other Species</h3>
+                <p>While primarily kept as single pairs or individuals, some Palm Cockatoos coexist peacefully with:</p>
+                <ul>
+                    <li>Other large parrots (supervised interaction only)</li>
+                    <li>Non-predatory domestic animals (dogs and cats require extreme caution)</li>
+                    <li>Human visitors (positive exposure prevents fear-based aggression)</li>
+                </ul>
+                <p>Never leave Palm Cockatoos unsupervised with other animals. Their size and beak strength can cause injury, while smaller animals may trigger predatory responses or cause fatal stress.</p>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-heart-broken"></i> Separation Anxiety</h4>
+                    <p>Palm Cockatoos form intense attachments and can develop severe separation anxiety when primary caretakers are absent. Gradual desensitisation to departure cues, providing engaging activities during alone time, and considering companion birds (if appropriate) can mitigate distress. Severe cases require consultation with an avian behaviourist.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/GHvu3q9.jpeg" alt="Social Bonding">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 17: Health Management -->
+    <section id="ch17" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">17</div>
+            <h2 class="chapter-title">Health and Disease Management</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Proactive health management distinguishes exceptional aviculture from mere keeping. Palm Cockatoos are masters of masking illness—a survival adaptation that means visible symptoms indicate advanced disease requiring urgent intervention.</p>
+
+                <h3>Signs of a Healthy Bird</h3>
+                <p>Establish baseline knowledge of normal appearance and behaviour:</p>
+                <ul>
+                    <li><strong>Alertness:</strong> Bright, responsive eyes; active engagement with environment</li>
+                    <li><strong>Posture:</strong> Upright, balanced stance; symmetrical wing carriage</li>
+                    <li><strong>Feather Condition:</strong> Smooth, glossy plumage without breaks, fraying, or abnormal loss</li>
+                    <li><strong>Appetite:</strong> Eager consumption of varied diet; consistent weight maintenance</li>
+                    <li><strong>Droppings:</strong> Firm feces with white urates and clear urine; consistent colour and volume</li>
+                    <li><strong>Vocalisation:</strong> Normal frequency and volume for individual; clear tone without wheezing</li>
+                    <li><strong>Respiration:</strong> Silent, effortless breathing at 20-30 breaths per minute at rest</li>
+                </ul>
+
+                <h3>Early Warning Signs</h3>
+                <p>Subtle changes requiring immediate attention:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Behavioural Changes</h4>
+                        <p>Lethargy, reduced vocalisation, aggression, or withdrawal from interaction often indicate illness before physical symptoms appear.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Appetite Changes</h4>
+                        <p>Refusing favourite foods, reduced consumption, or difficulty eating (dropping food, head shaking) signal dental, digestive, or systemic issues.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Respiratory Signs</h4>
+                        <p>Tail bobbing, open-mouth breathing, nasal discharge, or audible breathing indicate respiratory distress—always an emergency.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Droppings Changes</h4>
+                        <p>Diarrhea, colour changes (green, yellow, black), increased urine, or reduced output provide critical diagnostic information.</p>
+                    </div>
+                </div>
+
+                <h3>Quarantine Protocols</h3>
+                <p>Essential for preventing disease introduction:</p>
+                <ul>
+                    <li><strong>Duration:</strong> Minimum 45-60 days for new acquisitions</li>
+                    <li><strong>Location:</strong> Separate airspace (minimum 10 metres) from existing birds</li>
+                    <li><strong>Care Sequence:</strong> Attend to quarantined birds last; use dedicated equipment and clothing</li>
+                    <li><strong>Testing:</strong> Complete health screening during quarantine before introduction to main collection</li>
+                    <li><strong>Observation:</strong> Daily monitoring for signs of latent disease manifestation</li>
+                </ul>
+
+                <h3>First Aid Kit Essentials</h3>
+                <p>Maintain a well-stocked avian first aid kit:</p>
+                <ul>
+                    <li>Styptic powder (cornstarch or commercial product) for bleeding control</li>
+                    <li>Avian-safe disinfectant (F10 SC, chlorhexidine)</li>
+                    <li>Sterile gauze, bandages, and adhesive tape</li>
+                    <li>Heat pad or lamp for shock/trauma support</li>
+                    <li>Digital scale (1g accuracy) for weight monitoring</li>
+                    <li>Emergency contact numbers for avian veterinarian and poison helpline</li>
+                    <li>Carrier or hospital cage for transport</li>
+                    <li>Electrolyte replacement solution</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-ambulance"></i> Emergency Criteria</h4>
+                    <p>Seek immediate veterinary care for: difficulty breathing, bleeding that doesn't stop within 5 minutes, suspected poisoning, trauma (falls, attacks), prolonged vomiting or diarrhea, seizures, or sudden inability to perch. Delay can be fatal.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/Gvv2AWc.jpeg" alt="Health Examination">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 18: Common Diseases -->
+    <section id="ch18" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">18</div>
+            <h2 class="chapter-title">Common Diseases, Illnesses and Cures</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>While Palm Cockatoos are generally robust when properly cared for, they are susceptible to specific diseases that require prompt recognition and treatment. This chapter covers prevalent conditions, their presentations, and current treatment protocols.</p>
+
+                <h3>Psittacine Beak and Feather Disease (PBFD)</h3>
+                <p>The most devastating viral disease affecting cockatoos:</p>
+                <ul>
+                    <li><strong>Causative Agent:</strong> Circovirus; extremely resistant environmental pathogen</li>
+                    <li><strong>Transmission:</strong> Feather dust, fecal-oral route, vertical transmission from infected parents</li>
+                    <li><strong>Symptoms:</strong> Feather dystrophy, beak deformities, immunosuppression, lethargy, weight loss</li>
+                    <li><strong>Diagnosis:</strong> PCR testing of blood or feather pulp; screening essential before acquisition</li>
+                    <li><strong>Treatment:</strong> No cure; supportive care only. Euthanasia often the most humane option for advanced cases</li>
+                    <li><strong>Prevention:</strong> Strict quarantine, regular testing, excellent biosecurity</li>
+                </ul>
+
+                <h3>Psittacosis (Chlamydophila psittaci)</h3>
+                <p>Bacterial infection with zoonotic potential:</p>
+                <ul>
+                    <li><strong>Transmission:</strong> Inhalation of dried fecal particles; highly contagious</li>
+                    <li><strong>Symptoms:</strong> Respiratory distress, green urates, lethargy, anorexia, sudden death</li>
+                    <li><strong>Diagnosis:</strong> PCR testing of choanal swab or feces; serology</li>
+                    <li><strong>Treatment:</strong> Doxycycline for 45 days minimum; strict isolation during treatment</li>
+                    <li><strong>Zoonotic Risk:</strong> Can cause severe respiratory illness in humans; notify physician if exposed</li>
+                </ul>
+
+                <h3>Aspergillosis</h3>
+                <p>Fungal infection of respiratory system:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Acute Form</h4>
+                        <p>Rapid onset after exposure to high spore loads. Severe respiratory distress, cyanosis, sudden death. Requires emergency antifungal therapy.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Chronic Form</h4>
+                        <p>Gradual weight loss, exercise intolerance, voice changes, persistent respiratory signs. Difficult to treat; requires months of antifungal medication.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Predisposing Factors</h4>
+                        <p>Compromised immune system, poor ventilation, humid conditions, moldy food or bedding, vitamin A deficiency.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Prevention</h4>
+                        <p>Excellent ventilation, dry housing conditions, fresh food, immune support, regular health monitoring.</p>
+                    </div>
+                </div>
+
+                <h3>Other Significant Conditions</h3>
+                <ul>
+                    <li><strong>Polyomavirus:</strong> Affects young birds; causes hemorrhage, organ failure. Vaccination available in some regions.</li>
+                    <li><strong>Papillomatosis:</strong> Viral warts in cloaca or oral cavity; may transform to carcinoma. Surgical removal often necessary.</li>
+                    <li><strong>Bumblefoot (Pododermatitis):</strong> Bacterial infection of foot pads from improper perches or obesity. Requires veterinary debridement and antibiotic therapy.</li>
+                    <li><strong>Proventricular Dilatation Disease (PDD):</strong> Viral neuropathy causing digestive dysfunction. Difficult diagnosis; supportive care only.</li>
+                    <li><strong>Heavy Metal Toxicity:</strong> Zinc or lead ingestion from hardware, paint, or contaminated water. Chelation therapy if caught early.</li>
+                    <li><strong>Hypovitaminosis A:</strong> Vitamin A deficiency causing respiratory and reproductive issues. Corrected through dietary improvement and supplementation.</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-user-md"></i> Veterinary Partnership</h3>
+                    <p>No online guide replaces professional veterinary care. Establish a relationship with an avian veterinarian before emergencies arise. Annual health examinations, routine screening, and open communication form the foundation of disease prevention and early intervention.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/5LtKMII.jpeg" alt="Avian Veterinary Care">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 19: Preventative Health -->
+    <section id="ch19" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">19</div>
+            <h2 class="chapter-title">Preventative Health Measures</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Prevention is infinitely preferable to treatment in avian medicine. Implementing comprehensive preventative health protocols dramatically reduces disease incidence and supports long, healthy lives for your Palm Cockatoos.</p>
+
+                <h3>Biosecurity Protocols</h3>
+                <p>Prevent disease introduction and spread:</p>
+                <ul>
+                    <li><strong>Quarantine:</strong> 45-60 day isolation for all new birds with dedicated equipment</li>
+                    <li><strong>Visitor Restrictions:</strong> Limit access; provide foot baths and hand sanitisation</li>
+                    <li><strong>Wild Bird Exclusion:</strong> Secure aviaries prevent contact with potential disease vectors</li>
+                    <li><strong>Pest Control:</strong> Rodent and insect management prevents contamination</li>
+                    <li><strong>Equipment Disinfection:</strong> Regular sterilisation of food bowls, perches, and tools</li>
+                    <li><strong>Clothing Protocol:</strong> Dedicated aviary clothing and footwear; change between different bird areas</li>
+                </ul>
+
+                <h3>Vaccination Programs</h3>
+                <p>While limited vaccines exist for psittacines, discuss with your veterinarian:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Polyomavirus Vaccine</h4>
+                        <p>Available in some regions; primarily protects young birds. Two-dose series followed by annual boosters if recommended.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Pacheco's Disease</h4>
+                        <p>Vaccine exists but rarely used due to adverse reactions. Discuss risk-benefit with specialist veterinarian.</p>
+                    </div>
+                </div>
+
+                <h3>Parasite Prevention</h3>
+                <p>Regular screening and prophylaxis:</p>
+                <ul>
+                    <li><strong>Internal Parasites:</strong> Annual fecal examination; treat based on identification</li>
+                    <li><strong>External Parasites:</strong> Mites and lice uncommon in well-managed collections; ivermectin if detected</li>
+                    <li><strong>Mosquito Control:</strong> Prevent avian malaria transmission in suitable climates</li>
+                    <li><strong>Rodent Control:</strong> Prevents secondary parasite infestation and bacterial contamination</li>
+                </ul>
+
+                <h3>Nutritional Prevention</h3>
+                <p>Optimal diet prevents numerous conditions:</p>
+                <ul>
+                    <li>Vitamin A-rich foods prevent respiratory and reproductive disease</li>
+                    <li>Calcium and vitamin D3 balance prevents metabolic bone disease and egg binding</li>
+                    <li>Omega fatty acids support immune function and skin health</li>
+                    <li>Probiotics maintain healthy gut flora, outcompeting pathogenic bacteria</li>
+                    <li>Fresh, uncontaminated food prevents mycotoxicosis and bacterial enteritis</li>
+                </ul>
+
+                <h3>Environmental Prevention</h3>
+                <p>Housing quality directly impacts health:</p>
+                <ul>
+                    <li>Excellent ventilation prevents respiratory disease</li>
+                    <li>Appropriate humidity maintains respiratory mucosa integrity</li>
+                    <li>Clean, dry substrate prevents foot infections and parasite proliferation</li>
+                    <li>Appropriate perching prevents bumblefoot and arthritis</li>
+                    <li>Mental stimulation prevents stress-related immunosuppression</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-calendar-check"></i> Annual Health Schedule</h3>
+                    <p>Mark your calendar: Annual veterinary examination including complete blood count, biochemistry panel, fecal analysis, and weight assessment. Bi-annual screening for PBFD and psittacosis in multi-bird collections. Proactive health investment prevents reactive crisis expenditure.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/bc2m1Vr.jpeg" alt="Preventative Health">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 20: Breeding -->
+    <section id="ch20" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">20</div>
+            <h2 class="chapter-title">Breeding Palm Cockatoos</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Breeding Palm Cockatoos represents the pinnacle of avicultural achievement. Their complex social dynamics, specific environmental needs, and extended chick-rearing period demand exceptional dedication, resources, and expertise. Success requires meticulous preparation and unwavering commitment.</p>
+
+                <h3>Prerequisites for Breeding</h3>
+                <p>Before attempting breeding, ensure:</p>
+                <ul>
+                    <li><strong>Legal Compliance:</strong> Appropriate breeding permits and CITES documentation</li>
+                    <li><strong>Genetic Diversity:</strong> Unrelated pairs with documented lineages to prevent inbreeding</li>
+                    <li><strong>Age Maturity:</strong> Females 4-5 years, males 5-6 years minimum before first breeding</li>
+                    <li><strong>Physical Health:</strong> Complete veterinary screening including PBFD, psittacosis, and general health assessment</li>
+                    <li><strong>Behavioural Compatibility:</strong> Established pair bond with mutual preening and food sharing observed</li>
+                    <li><strong>Financial Resources:</strong> Capacity for unexpected veterinary costs, specialist feeds, and equipment</li>
+                    <li><strong>Time Commitment:</strong> Availability for daily monitoring, potential hand-rearing, and record keeping</li>
+                </ul>
+
+                <h3>Pair Selection</h3>
+                <p>Genetic and behavioural compatibility determines success:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Genetic Considerations</h4>
+                        <p>Request DNA-based relationship testing if pedigree documentation is incomplete. Avoid pairing birds with common ancestors within three generations.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Behavioural Assessment</h4>
+                        <p>Observe potential pairs for compatible activity levels, body size parity, and mutual interest. Forced pairings rarely succeed and may result in serious injury.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Subspecies Matching</h4>
+                        <p>Pair same subspecies (P. a. aterrimus, P. a. goliath, or P. a. stenolophus) to maintain genetic integrity and avoid hybridisation.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Previous Experience</h4>
+                        <p>Proven breeders offer higher success probability, but first-time pairs can succeed with optimal conditions and patience.</p>
+                    </div>
+                </div>
+
+                <h3>Environmental Conditioning</h3>
+                <p>Stimulate breeding behaviour through environmental manipulation:</p>
+                <ul>
+                    <li><strong>Photoperiod:</strong> Gradually increase daylight hours to 14-16 hours simulating breeding season</li>
+                    <li><strong>Temperature:</strong> Maintain 22-26°C; slight increase may stimulate hormonal activity</li>
+                    <li><strong>Humidity:</strong> Increase to 60-70% to support egg development and chick health</li>
+                    <li><strong>Diet:</strong> Increase protein, calcium, and caloric density 6-8 weeks before anticipated breeding</li>
+                    <li><strong>Nest Box Introduction:</strong> Provide 2-3 months before expected laying to allow exploration and acceptance</li>
+                    <li><strong>Privacy:</strong> Minimise disturbance; visual barriers around nest area reduce stress</li>
+                </ul>
+
+                <h3>Breeding Behaviour Observation</h3>
+                <p>Recognise courtship and mating behaviours:</p>
+                <ul>
+                    <li><strong>Male Display:</strong> Crest erection, wing spreading, vocalisation, and potential drumming behaviour</li>
+                    <li><strong>Mutual Preening:</strong> Allopreening (preening each other) indicates strong pair bond</li>
+                    <li><strong>Copulation:</strong> Male mounts female, balancing with wings; brief but frequent during fertile period</li>
+                    <li><strong>Nest Inspection:</strong> Both birds investigate and modify nest box interior</li>
+                    <li><strong>Increased Territoriality:</strong> Defensive behaviour around nest area is normal during breeding</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-circle"></i> Breeding Risks</h4>
+                    <p>Breeding Palm Cockatoos carries significant risks including egg binding, calcium depletion, aggressive mate injury, and chick mortality. Never breed without veterinary support readily available. First-time breeders should mentor under experienced aviculturists.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/3Mh7JNu.jpeg" alt="Breeding Pair">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 21: Nest Box Requirements -->
+    <section id="ch21" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">21</div>
+            <h2 class="chapter-title">Nest Box Requirements and Specifications</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>The nest box is perhaps the most critical piece of equipment in Palm Cockatoo breeding. It must satisfy the birds' instinctual needs while allowing keeper access for monitoring, cleaning, and potential intervention.</p>
+
+                <h3>Design Specifications</h3>
+                <p>Based on natural tree hollow dimensions and captive breeding successes:</p>
+                <ul>
+                    <li><strong>Internal Dimensions:</strong> 60cm × 60cm × 120cm (width × depth × height)</li>
+                    <li><strong>Entrance Hole:</strong> 20-25cm diameter, positioned upper third of front panel</li>
+                    <li><strong>Material:</strong> 25mm untreated hardwood (oak, yellowwood, or similar); exterior grade plywood acceptable if lined</li>
+                    <li><strong>Wall Thickness:</strong> Minimum 25mm for insulation and security</li>
+                    <li><strong>Roof:</strong> Removable or hinged for access; slight overhang prevents water ingress</li>
+                    <li><strong>Drainage:</strong> Small holes in floor corners prevent water accumulation</li>
+                    <li><strong>Perch:</strong> External perch below entrance hole aids access</li>
+                </ul>
+
+                <h3>Interior Configuration</h3>
+                <p>Create appropriate microenvironment:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Substrate</h4>
+                        <p>10-15cm layer of untreated wood shavings or coarse sawdust. Avoid fine dust which can irritate respiratory systems or impact chicks.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Concavity</h4>
+                        <p>Shallow depression (5cm deep, 30cm diameter) in substrate helps contain eggs and prevents rolling.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Climbing Texture</h4>
+                        <p>Rough interior walls or attached hardware cloth assists chicks in climbing and developing foot strength.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Inspection Access</h4>
+                        <p>Side or top opening door (30cm × 30cm minimum) with secure latch allows monitoring without major disturbance.</p>
+                    </div>
+                </div>
+
+                <h3>Placement and Positioning</h3>
+                <p>Strategic location maximises acceptance and success:</p>
+                <ul>
+                    <li><strong>Height:</strong> Mount 2-3 metres above ground or aviary floor</li>
+                    <li><strong>Orientation:</strong> Entrance facing east or northeast avoids prevailing winds and afternoon heat</li>
+                    <li><strong>Privacy:</strong> Partial visual screening with plants or barriers reduces disturbance stress</li>
+                    <li><strong>Stability:</strong> Secure mounting prevents wobbling which discourages use</li>
+                    <li><strong>Accessibility:</strong> Keeper access for monitoring without entering main flight area</li>
+                    <li><strong>Removal Path:</strong> Consider how chicks will be accessed for health checks or hand-rearing</li>
+                </ul>
+
+                <h3>Maintenance Schedule</h3>
+                <p>Proper maintenance prevents disease and encourages reuse:</p>
+                <ul>
+                    <li><strong>Pre-Season:</strong> Thorough disinfection with F10 SC; replace all substrate; repair any damage</li>
+                    <li><strong>During Breeding:</strong> Minimal intervention; spot clean only if absolutely necessary</li>
+                    <li><strong>Post-Breeding:</strong> Complete cleaning and disinfection; allow to dry thoroughly before reuse</li>
+                    <li><strong>Annual Replacement:</strong> Consider replacing heavily soiled or chewed boxes to prevent bacterial buildup</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-home"></i> The Avian Luxe Nest Box Tip</h3>
+                    <p>Some pairs show strong preferences for specific wood types or interior dimensions. If a proven pair rejects a new box, try offering their previously used box (thoroughly cleaned) or replicate successful dimensions exactly. Palm Cockatoos can be particular about their nesting environment.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/lcmMThx.jpeg" alt="Nest Box Design">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 22: Incubation and Hand-Rearing -->
+    <section id="ch22" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">22</div>
+            <h2 class="chapter-title">Incubation and Hand-Rearing</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Whether assisting a struggling pair or pursuing deliberate hand-rearing for tame specimens, understanding artificial incubation and chick-rearing is essential. These skills separate professional aviculturists from hobbyists and directly impact chick survival rates.</p>
+
+                <h3>Artificial Incubation</h3>
+                <p>When parent birds fail or for controlled breeding programs:</p>
+                <ul>
+                    <li><strong>Egg Retrieval:</strong> Collect within 24 hours of laying; handle minimally, keeping pointed end down</li>
+                    <li><strong>Storage:</strong> If not immediate incubation, store at 16-18°C, 75% humidity, turning twice daily</li>
+                    <li><strong>Incubator Selection:</strong> Commercial avian incubator with precise temperature and humidity control</li>
+                    <li><strong>Temperature:</strong> 37.2°C (99.0°F) for Palm Cockatoo eggs</li>
+                    <li><strong>Humidity:</strong> 45-50% for first 25 days; increase to 65% for hatching period</li>
+                    <li><strong>Turning:</strong> Automatic turning every 1-2 hours, or manual turning minimum 5 times daily</li>
+                    <li><strong>Candling:</strong> Check development at days 7, 14, and 21; remove non-viable eggs</li>
+                </ul>
+
+                <h3>Hand-Rearing Protocol</h3>
+                <p>Demanding but rewarding when executed correctly:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Brooder Environment</h4>
+                        <p>Start at 36°C, 60% humidity for hatchlings. Gradually reduce to 28°C by 3 weeks. Use soft, absorbent substrate; change frequently.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Formula Selection</h4>
+                        <p>High-quality commercial parrot hand-rearing formula (Harrison's, Roudybush, or Vetafarm). Never use homemade substitutes or human baby formula.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Feeding Schedule</h4>
+                        <p>Day 1-7: Every 2 hours (including night). Week 2: Every 3 hours. Week 3-4: Every 4 hours. Week 5-6: Every 5-6 hours. Gradually introduce solid foods from week 4.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Feeding Technique</h4>
+                        <p>Use appropriate-sized syringe or spoon. Feed at 39-41°C. Never force-feed; allow chick to request food. Monitor crop emptying between feeds.</p>
+                    </div>
+                </div>
+
+                <h3>Critical Care Considerations</h3>
+                <p>Prevent common hand-rearing complications:</p>
+                <ul>
+                    <li><strong>Crop Stasis:</strong> Food remains in crop; causes fermentation and bacterial overgrowth. Prevent by correct temperature, proper consistency, and not overfilling</li>
+                    <li><strong>Crop Burn:</strong> Formula too hot causes necrosis. Always test temperature on wrist before feeding</li>
+                    <li><strong>Aspiration:</strong> Formula entering lungs causes fatal pneumonia. Feed slowly, allow chick to swallow between depositions</li>
+                    <li><strong>Bacterial Infection:</strong> Strict hygiene essential; sterilise all equipment between feeds</li>
+                    <li><strong>Stunting:</strong> Insufficient nutrition or incorrect formula; monitor weight gain daily (10-15% increase expected)</li>
+                </ul>
+
+                <h3>Co-Parenting Approach</h3>
+                <p>Alternative to full hand-rearing:</p>
+                <ul>
+                    <li>Allow parents to brood and feed for first 2-3 weeks</li>
+                    <li>Remove chicks for brief handling sessions to encourage tameness</li>
+                    <li>Return to parents between sessions</li>
+                    <li>Reduces hand-rearing workload while producing well-socialised birds</li>
+                    <li>Requires confident, non-aggressive parent birds</li>
+                    <li>Monitor closely for parental rejection or chick neglect</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-user-nurse"></i> Hand-Rearing Commitment</h4>
+                    <p>Hand-rearing Palm Cockatoos requires 24-hour dedication for 8-12 weeks. Sleep deprivation, emotional stress, and significant financial investment are realities. Do not undertake lightly. Many experienced aviculturists prefer parent-rearing with brief daily handling for optimal chick welfare.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/6sUK50w.jpeg" alt="Hand-Rearing">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 23: Chick Development -->
+    <section id="ch23" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">23</div>
+            <h2 class="chapter-title">Chick Development and Weaning</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Understanding normal developmental milestones allows early identification of problems and appropriate weaning support. Palm Cockatoo chicks develop more slowly than many parrot species, requiring extended parental or human care.</p>
+
+                <h3>Developmental Timeline</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Week 1-2</h4>
+                        <p>Altricial hatchlings with minimal down. Eyes closed. Totally dependent on crop feeding. Weight should double by day 7.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Week 3-4</h4>
+                        <p>Pin feathers emerge. Eyes begin opening (day 14-18). Increased vocalisation. Begin offering small pieces of soft food.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Week 5-8</h4>
+                        <p>Feather tracts develop rapidly. Begin climbing and exploring. Increased solid food interest. Gradual reduction in formula frequency.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Week 9-12</h4>
+                        <p>Near-full feathering. Active, curious, and increasingly independent. Transition to adult diet. Fledging occurs around 10-12 weeks.</p>
+                    </div>
+                </div>
+
+                <h3>Weaning Protocol</h3>
+                <p>Gradual transition prevents psychological and physical stress:</p>
+                <ul>
+                    <li><strong>Introduction (Week 4-5):</strong> Offer small pieces of soft fruits, vegetables, and soaked pellets alongside formula</li>
+                    <li><strong>Exploration (Week 6-7):</strong> Provide variety of textures and shapes; allow play with food items</li>
+                    <li><strong>Reduction (Week 8-9):</strong> Gradually decrease formula volume as solid intake increases</li>
+                    <li><strong>Transition (Week 10-11):</strong> Offer formula only twice daily; ensure adequate solid food consumption</li>
+                    <li><strong>Completion (Week 12+):</strong> Full conversion to adult diet; monitor weight closely</li>
+                </ul>
+
+                <h3>Weight Monitoring</h3>
+                <p>Daily weighing provides essential health information:</p>
+                <ul>
+                    <li><strong>Hatch Weight:</strong> 18-25 grams typically</li>
+                    <li><strong>Expected Gain:</strong> 10-15% daily increase during first 4 weeks</li>
+                    <li><strong>Weaning Dip:</strong> Temporary 5-10% weight loss normal during weaning transition</li>
+                    <li><strong>Adult Weight:</strong> Gradual approach to 500-1200g over 6-12 months</li>
+                    <li><strong>Red Flags:</strong> Weight loss >10% in 24 hours, failure to gain for 3 consecutive days, or consistent downward trend</li>
+                </ul>
+
+                <h3>Socialisation During Development</h3>
+                <p>Critical period for behavioural shaping:</p>
+                <ul>
+                    <li><strong>Week 2-4:</strong> Begin gentle handling for short periods; speak softly</li>
+                    <li><strong>Week 5-8:</strong> Introduce variety of safe objects, textures, and sounds</li>
+                    <li><strong>Week 9-12:</strong> Encourage exploration, step-up training, and positive human interaction</li>
+                    <li><strong>Week 12+:</strong> Continue socialisation with multiple people; expose to household activities</li>
+                    <li><strong>Avoid:</strong> Forceful handling, punishment, or isolation during this formative period</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-baby"></i> The Avian Luxe Weaning Wisdom</h3>
+                    <p>Never rush weaning. Palm Cockatoos weaned too early may develop lifelong behavioural issues including excessive screaming, feather plucking, and poor eating habits. Allow chicks to self-wean at their own pace while offering abundant appropriate food choices. Patience during this phase yields confident, well-adjusted adults.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/V0kc283.jpeg" alt="Chick Development">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 24: Emergency Preparedness -->
+    <section id="ch24" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">24</div>
+            <h2 class="chapter-title">Emergency Preparedness and First Aid</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Avian emergencies demand immediate, knowledgeable action. Minutes matter in cases of bleeding, respiratory distress, or toxin exposure. Preparation and training transform panic into effective life-saving response.</p>
+
+                <h3>Emergency Action Plan</h3>
+                <p>Pre-established protocols save critical time:</p>
+                <ul>
+                    <li><strong>Veterinary Contact:</strong> Pre-program avian veterinarian number; confirm 24-hour emergency availability</li>
+                    <li><strong>Transport Ready:</strong> Hospital cage or carrier always prepared with towel and heat source</li>
+                    <li><strong>Backup Veterinarian:</strong> Identify secondary clinic in case primary is unavailable</li>
+                    <li><strong>Emergency Fund:</strong> Financial reserve for unexpected veterinary costs</li>
+                    <li><strong>Information Packet:</strong> Current health records, diet details, and behavioural notes for veterinary reference</li>
+                </ul>
+
+                <h3>Common Emergency Scenarios</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Bleeding</h4>
+                        <p>Apply direct pressure with clean gauze. Styptic powder for nail quicks. Blood feathers require plucking only if bleeding doesn't stop with pressure—otherwise, veterinary intervention.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Burns</h4>
+                        <p>Cool with room-temperature water (never ice). Do not apply creams or ointments. Cover with clean, damp cloth. Immediate veterinary care for electrical or severe thermal burns.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Respiratory Distress</h4>
+                        <p>Move to warm, quiet, humid environment. Minimise stress. Do not attempt home treatment. Transport immediately in oxygen-ready carrier if available.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Poisoning</h4>
+                        <p>Remove source immediately. Do not induce vomiting unless instructed by veterinarian. Bring toxin container or sample. Contact poison helpline while en route to clinic.</p>
+                    </div>
+                </div>
+
+                <h3>First Aid Kit Contents</h3>
+                <p>Maintain a dedicated avian first aid kit:</p>
+                <ul>
+                    <li>Digital scale (1g accuracy) with perch attachment</li>
+                    <li>Heat pad or hot water bottle (wrapped to prevent burns)</li>
+                    <li>Styptic powder or cornstarch</li>
+                    <li>Clean towels and gauze pads</li>
+                    <li>Avian-safe disinfectant (F10 SC)</li>
+                    <li>Sterile saline solution for eye or wound flushing</li>
+                    <li>Tweezers and blunt-tipped scissors</li>
+                    <li>Emergency feeding syringes and crop tubes (trained users only)</li>
+                    <li>Electrolyte solution</li>
+                    <li>Flashlight for examination</li>
+                    <li>Transport carrier with perch</li>
+                </ul>
+
+                <h3>Disaster Preparedness</h3>
+                <p>South African-specific environmental risks:</p>
+                <ul>
+                    <li><strong>Power Outages:</strong> Battery-powered heat lamps and oxygen concentrators for load shedding</li>
+                    <li><strong>Wildfires:</strong> Evacuation plan with portable carriers and 72-hour food/water supply</li>
+                    <li><strong>Flooding:</strong> Elevated aviary design; sandbags for ground-level facilities</li>
+                    <li><strong>Extreme Heat:</strong> Misting systems, shade cloth, and frozen water bottles for cooling</li>
+                    <li><strong>Civil Unrest:</strong> Secure, defensible location for birds if property evacuation necessary</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Critical Reminder</h4>
+                    <p>First aid is never a substitute for veterinary care. Its purpose is stabilisation for professional treatment. Always transport to avian veterinarian after initial first aid, even if bird appears recovered. Internal injuries or delayed complications are common.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/xHDqNpb.jpeg" alt="Emergency Preparedness">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 25: Record Keeping -->
+    <section id="ch25" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">25</div>
+            <h2 class="chapter-title">Record Keeping and Documentation</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Meticulous records transform individual observations into actionable knowledge. For breeding programs, legal compliance, and veterinary care, comprehensive documentation is non-negotiable. Modern tools make this easier than ever, but consistency remains key.</p>
+
+                <h3>Essential Records</h3>
+                <p>Maintain detailed files for each bird:</p>
+                <ul>
+                    <li><strong>Acquisition Records:</strong> Date, source, price, CITES permits, hatch date, parentage</li>
+                    <li><strong>Identification:</strong> Microchip number, band numbers, photographs, unique markings</li>
+                    <li><strong>Health History:</strong> All veterinary visits, test results, treatments, and outcomes</li>
+                    <li><strong>Weight Log:</strong> Weekly weighings with date, time, and notes</li>
+                    <li><strong>Diet Records:</strong> Daily food types and quantities consumed</li>
+                    <li><strong>Behavioural Notes:</strong> Personality traits, training progress, behavioural concerns</li>
+                    <li><strong>Breeding Records:</strong> Pairings, egg dates, fertility, hatch rates, chick development</li>
+                    <li><strong>Moult Records:</strong> Timing, duration, and any abnormalities</li>
+                    <li><strong>Death Records:</strong> Date, suspected cause, necropsy results if performed</li>
+                </ul>
+
+                <h3>Digital vs. Physical Systems</h3>
+                <p>Both have advantages; many keepers use hybrid approaches:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Digital Records</h4>
+                        <p>Spreadsheets, dedicated software (BirdTricks, Aviary Manager), or cloud-based systems. Searchable, backup-capable, and accessible from multiple devices. Risk of data loss if not backed up.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Physical Records</h4>
+                        <p>Bound journals, index card systems, or printed forms. Immune to digital failures; tangible and legally admissible. Risk of damage or loss; require secure storage.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Photographic Documentation</h4>
+                        <p>Monthly photographs track plumage condition, body condition, and ageing changes. Essential for identification and insurance purposes.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Financial Records</h4>
+                        <p>Track all expenses for tax purposes (if breeding commercially) and to assess true cost of ownership. Include veterinary, food, housing, and equipment costs.</p>
+                    </div>
+                </div>
+
+                <h3>Legal Documentation Requirements</h3>
+                <p>South African compliance mandates:</p>
+                <ul>
+                    <li><strong>Permit Files:</strong> Copies of all provincial and national permits with renewal dates</li>
+                    <li><strong>CITES Documentation:</strong> All certificates of captive breeding, import/export permits, and microchip registration</li>
+                    <li><strong>Transaction Records:</strong> Invoices, receipts, and transfer documentation for all acquisitions and disposals</li>
+                    <li><strong>Breeding Returns:</strong> Annual reporting of breeding outcomes to provincial authorities</li>
+                    <li><strong>Mortality Records:</strong> Veterinary confirmation of death with cause when possible</li>
+                </ul>
+
+                <h3>Data Analysis for Breeding Success</h3>
+                <p>Transform raw data into actionable insights:</p>
+                <ul>
+                    <li><strong>Fertility Rates:</strong> Track percentage of fertile eggs per clutch and per pair over time</li>
+                    <li><strong>Hatchability:</strong> Monitor successful hatches versus fertile eggs to identify incubation or parental issues</li>
+                    <li><strong>Survival Rates:</strong> Follow chicks from hatch to weaning and adulthood; identify mortality patterns</li>
+                    <li><strong>Genetic Tracking:</strong> Maintain pedigree databases to prevent inbreeding and guide pair selection</li>
+                    <li><strong>Financial Analysis:</strong> Calculate true cost per chick produced; identify areas for efficiency improvement</li>
+                    <li><strong>Seasonal Patterns:</strong> Identify optimal breeding windows based on historical success data</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-chart-line"></i> The Avian Luxe Record-Keeping Standard</h3>
+                    <p>We recommend daily digital logging with weekly physical backup. Use smartphone apps for immediate capture of observations, photographs, and weights. Schedule monthly data review sessions to identify trends and adjust management practices. Exceptional records distinguish exceptional aviculturists.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/OtbAPtE.jpeg" alt="Record Keeping">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 26: Working with Avian Veterinarians -->
+    <section id="ch26" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">26</div>
+            <h2 class="chapter-title">Working with Avian Veterinarians in South Africa</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Establishing a productive partnership with a qualified avian veterinarian is among the most important investments a Palm Cockatoo keeper can make. In South Africa, avian specialists are concentrated in major urban centres, requiring planning for those in outlying areas.</p>
+
+                <h3>Finding Qualified Avian Veterinarians</h3>
+                <p>South Africa has several excellent avian veterinary practitioners:</p>
+                <ul>
+                    <li><strong>University Veterinary Faculties:</strong> Onderstepoort (Pretoria), Faculty of Veterinary Science offers specialist referrals and advanced diagnostics</li>
+                    <li><strong>Specialist Practices:</strong> Johannesburg, Cape Town, Durban, and Port Elizabeth host dedicated avian and exotic animal clinics</li>
+                    <li><strong>South African Veterinary Association:</strong> Maintains directory of members with avian interest or specialisation</li>
+                    <li><strong>Avicultural Networks:</strong> Fellow breeders often provide recommendations based on direct experience</li>
+                    <li><strong>Online Resources:</strong> Websites like Exotic Animal Veterinary Services and Bird and Exotic Animal Hospital</li>
+                </ul>
+
+                <h3>Building the Veterinary Relationship</h3>
+                <p>Maximise the value of professional partnerships:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Initial Consultation</h4>
+                        <p>Schedule wellness examination before emergencies arise. Establish baseline health data and discuss husbandry practices. Bring complete records and diet history.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Regular Communication</h4>
+                        <p>Don't wait for crises. Share weight trends, behavioural observations, and breeding outcomes. Photograph concerns for telemedicine consultation when appropriate.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Emergency Protocols</h4>
+                        <p>Confirm after-hours emergency procedures. Know the location of 24-hour facilities. Maintain transport carrier ready at all times.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Continuing Education</h4>
+                        <p>Attend veterinary-led workshops and seminars. Stay current on emerging diseases and treatment protocols. Your knowledge enhances the veterinarian's ability to help your birds.</p>
+                    </div>
+                </div>
+
+                <h3>Diagnostic Capabilities</h3>
+                <p>Understand available testing and limitations:</p>
+                <ul>
+                    <li><strong>In-House Testing:</strong> Fecal floats, gram stains, blood smears, and basic biochemistry at well-equipped practices</li>
+                    <li><strong>Reference Laboratories:</strong> Histopathology, advanced serology, PCR testing, and toxicology through Onderstepoort and private labs</li>
+                    <li><strong>Imaging:</strong> Radiography widely available; ultrasound and endoscopy at specialist centres</li>
+                    <li><strong>Surgical Facilities:</strong> Orthopaedic, soft tissue, and endoscopic surgery at referral hospitals</li>
+                    <li><strong>Turnaround Times:</strong> Plan for 3-7 days for reference lab results; factor into treatment decisions</li>
+                </ul>
+
+                <h3>Financial Planning for Veterinary Care</h3>
+                <p>Quality avian veterinary care represents significant investment:</p>
+                <ul>
+                    <li><strong>Routine Examination:</strong> R800-R1,500 depending on location and extent</li>
+                    <li><strong>Blood Work Panel:</strong> R1,500-R3,000 for comprehensive screening</li>
+                    <li><strong>Radiographs:</strong> R1,000-R2,000 per series</li>
+                    <li><strong>Surgery:</strong> R5,000-R20,000+ depending on complexity</li>
+                    <li><strong>Emergency Fees:</strong> After-hours consultations typically 1.5-2× standard rates</li>
+                    <li><strong>Insurance:</strong> Consider exotic pet insurance; limited options in South Africa but growing</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-user-md"></i> Veterinary Partnership Warning</h4>
+                    <p>Never self-diagnose or self-treat based on internet information. What appears similar may have vastly different underlying causes requiring different treatments. Delayed professional care often transforms manageable conditions into life-threatening emergencies. The cost of veterinary consultation is always less than the cost of losing a bird.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/mMi7vq4.jpeg" alt="Avian Veterinary Care">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 27: Seasonal Care -->
+    <section id="ch27" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">27</div>
+            <h2 class="chapter-title">Seasonal Care Considerations</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>South Africa's diverse climate zones require adaptive husbandry throughout the year. Understanding how seasonal changes affect Palm Cockatoos allows proactive management that prevents weather-related stress and illness.</p>
+
+                <h3>Summer Management (December - February)</h3>
+                <p>Heat stress prevention is paramount:</p>
+                <ul>
+                    <li><strong>Temperature Control:</strong> Shade cloth over outdoor aviaries; misting systems activated before 10 AM</li>
+                    <li><strong>Hydration:</strong> Multiple water stations; add water-rich foods (melon, cucumber, sprouts)</li>
+                    <li><strong>Ventilation:</strong> Maximize air flow; consider exhaust fans for enclosed areas</li>
+                    <li><strong>Food Safety:</strong> Remove fresh food within 2 hours; prevent spoilage and bacterial growth</li>
+                    <li><strong>Pest Control:</strong> Increased fly and mosquito activity; rigorous hygiene prevents infestation</li>
+                    <li><strong>Breeding Cessation:</strong> Most pairs naturally reduce breeding; respect their seasonal rhythm</li>
+                </ul>
+
+                <h3>Autumn Management (March - May)</h3>
+                <p>Transition period requiring vigilance:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Temperature Fluctuations</h4>
+                        <p>Wide day-night temperature variations stress immune systems. Provide sheltered roosting areas and consider supplemental heating for sudden cold snaps.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Moult Season</h4>
+                        <p>Many Palm Cockatoos moult during autumn. Increase protein, amino acids, and bathing opportunities. Expect temporary irritability and increased sleep needs.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Breeding Preparation</h4>
+                        <p>Natural breeding season approaches. Begin conditioning pairs with enhanced nutrition and nest box preparation if breeding is planned.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Immune Support</h4>
+                        <p>Transition stress increases disease susceptibility. Probiotic supplementation and immune-boosting foods provide additional protection.</p>
+                    </div>
+                </div>
+
+                <h3>Winter Management (June - August)</h3>
+                <p>Cold weather challenges, particularly on the Highveld:</p>
+                <ul>
+                    <li><strong>Heating:</strong> Maintain minimum 18°C in sleeping areas; oil-filled radiators or ceramic heat emitters (safe, non-light emitting)</li>
+                    <li><strong>Humidity:</strong> Combat dry winter air with humidifiers or frequent misting; prevents respiratory irritation</li>
+                    <li><strong>Daylight:</strong> Natural daylight decreases; provide full-spectrum lighting 12-14 hours to prevent depression and maintain vitamin D3 synthesis</li>
+                    <li><strong>Diet Adjustment:</strong> Slightly increase caloric density; offer warm foods (cooked grains, warmed sweet potato)</li>
+                    <li><strong>Water Management:</strong> Prevent freezing in unheated areas; check water temperature frequently</li>
+                    <li><strong>Peak Breeding:</strong> Natural breeding season for many pairs; monitor closely for egg-laying and chick-rearing</li>
+                </ul>
+
+                <h3>Spring Management (September - November)</h3>
+                <p>Renewal and growth period:</p>
+                <ul>
+                    <li><strong>Allergen Awareness:</strong> Increased pollen may trigger respiratory sensitivity; monitor for sneezing or discharge</li>
+                    <li><strong>Nesting Behaviour:</strong> Hormonal activity peaks; manage pair interactions and prevent unwanted egg-laying in pet birds</li>
+                    <li><strong>Juvenile Integration:</strong> Young birds weaned over winter integrate into new environments during mild weather</li>
+                    <li><strong>Facility Maintenance:</strong> Repair winter damage; repaint, reseal, and prepare for summer heat</li>
+                    <li><strong>Parasite Surge:</strong> Warmer temperatures increase parasite activity; intensify prevention protocols</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-sun"></i> Regional Adaptation</h3>
+                    <p>KwaZulu-Natal keepers face minimal seasonal variation but must prepare for cyclone season (November-April). Western Cape keepers manage wet winters and dry summers. Highveld keepers battle extreme temperature ranges. Tailor these guidelines to your specific microclimate and local weather patterns.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/YBZ1zTM.jpeg" alt="Seasonal Care">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 28: Travel and Transportation -->
+    <section id="ch28" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">28</div>
+            <h2 class="chapter-title">Travel and Transportation</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Transporting Palm Cockatoos requires meticulous planning and execution. Whether moving to a new home, attending veterinary appointments, or travelling to breeding loans, every journey stresses these sensitive birds. Minimising that stress is both an art and a science.</p>
+
+                <h3>Carrier Requirements</h3>
+                <p>Appropriate transport containers prevent injury and escape:</p>
+                <ul>
+                    <li><strong>Dimensions:</strong> Allow bird to stand upright without crest touching top; sufficient width for comfortable perching</li>
+                    <li><strong>Material:</strong> Rigid, impact-resistant plastic or fibreglass; metal doors with secure latches</li>
+                    <li><strong>Ventilation:</strong> Multiple screened openings on at least three sides; prevent overheating while ensuring airflow</li>
+                    <li><strong>Perch:</strong> Fixed, stable perch at appropriate height; non-slip surface</li>
+                    <li><strong>Visibility:</strong> Partial cover reduces stress while allowing some environmental awareness</li>
+                    <li><strong>Security:</strong> Check all latches twice; Palm Cockatoos are master escape artists</li>
+                </ul>
+
+                <h3>Pre-Transport Preparation</h3>
+                <p>Reduce stress through careful preparation:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Carrier Familiarisation</h4>
+                        <p>Place carrier in aviary 2-3 days before travel. Offer treats inside. Allow voluntary exploration to create positive associations.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Food and Water</h4>
+                        <p>Remove food 2 hours before travel to prevent motion sickness. Provide water-soaked greens or water bottle for journeys over 2 hours.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Documentation</h4>
+                        <p>Ensure all permits, health certificates, and identification are current and accessible. Carry copies in waterproof container.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Environmental Control</h4>
+                        <p>Pre-warm or pre-cool vehicle before introducing bird. Never leave bird in parked vehicle, even briefly—temperatures can become lethal within minutes.</p>
+                    </div>
+                </div>
+
+                <h3>During Transport</h3>
+                <p>Active management prevents complications:</p>
+                <ul>
+                    <li><strong>Vehicle Temperature:</strong> Maintain 20-24°C; use air conditioning or heating as needed</li>
+                    <li><strong>Positioning:</strong> Secure carrier to prevent shifting; place on flat surface away from direct sunlight</li>
+                    <li><strong>Noise Reduction:</strong> Minimise loud music, shouting, or sudden sounds; some birds benefit from soft classical music</li>
+                    <li><strong>Monitoring:</strong> Check bird every 30 minutes for signs of distress (panting, lethargy, open-mouth breathing)</li>
+                    <li><strong>Duration:</strong> Minimise travel time; plan direct routes with minimal stops</li>
+                </ul>
+
+                <h3>Air Travel Considerations</h3>
+                <p>South African domestic and international air transport:</p>
+                <ul>
+                    <li><strong>Airline Policies:</strong> Confirm avian transport policies well in advance; many carriers restrict parrot transport</li>
+                    <li><strong>IATA Compliance:</strong> Container must meet International Air Transport Association specifications</li>
+                    <li><strong>Health Certificates:</strong> Required within 10 days of travel; additional permits for CITES species</li>
+                    <li><strong>Sedation:</strong> Generally contraindicated; increases risk of cardiac and respiratory complications</li>
+                    <li><strong>Direct Flights:</strong> Always preferred; reduces handling stress and transit time</li>
+                    <li><strong>Seasonal Restrictions:</strong> Many airlines embargo live animal transport during extreme weather periods</li>
+                </ul>
+
+                <h3>Post-Transport Recovery</h3>
+                <p>Allow adequate adjustment time:</p>
+                <ul>
+                    <li><strong>Quiet Introduction:</strong> Place carrier in new environment for 30 minutes before opening; allow bird to observe surroundings</li>
+                    <li><strong>Offer Water:</strong> First priority upon release; travel dehydrates even in climate-controlled vehicles</li>
+                    <li><strong>Monitor Eating:</strong> Some birds refuse food for 12-24 hours post-travel; offer favourite items to stimulate appetite</li>
+                    <li><strong>Rest Period:</strong> Minimise handling and interaction for 24-48 hours; allow stress hormone levels to normalise</li>
+                    <li><strong>Health Check:</strong> Weigh and observe droppings; schedule veterinary examination if concerns arise</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-car-crash"></i> Transport Safety</h4>
+                    <p>Never transport Palm Cockatoos in open vehicles or unsecured containers. Sudden stops, accidents, or escape can be fatal. The investment in a quality carrier and careful transport protocol protects both your bird and your emotional wellbeing. Plan for contingencies: carry emergency supplies, identify veterinary clinics along your route, and never rush.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/GHvu3q9.jpeg" alt="Transportation">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 29: Conservation -->
+    <section id="ch29" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">29</div>
+            <h2 class="chapter-title">Conservation and Ethical Considerations</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Every Palm Cockatoo in captivity represents a connection to wild populations facing increasing pressure. Ethical aviculture acknowledges this responsibility and actively contributes to conservation, whether through direct support, education, or exemplary husbandry that maintains genetic diversity.</p>
+
+                <h3>Wild Population Threats</h3>
+                <p>Understanding pressures on wild birds informs ethical captive management:</p>
+                <ul>
+                    <li><strong>Habitat Loss:</strong> Deforestation for agriculture, logging, and development destroys nesting hollows and food sources</li>
+                    <li><strong>Climate Change:</strong> Altered rainfall patterns and increased fire frequency impact food availability and breeding success</li>
+                    <li><strong>Illegal Trade:</strong> Persistent poaching for black market despite CITES protection</li>
+                    <li><strong>Low Reproductive Rate:</strong> Single-egg clutches and extended parental care limit population recovery</li>
+                    <li><strong>Fragmentation:</strong> Isolated populations lose genetic diversity and face local extinction</li>
+                </ul>
+
+                <h3>Captive Breeding as Conservation</h3>
+                <p>Responsible breeding programs support species survival:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Genetic Reservoir</h4>
+                        <p>Well-managed captive populations preserve genetic diversity that may be lost in wild populations. Maintain detailed pedigrees and avoid inbreeding.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Research Contribution</h4>
+                        <p>Captive birds provide opportunities for non-invasive research on behaviour, nutrition, and reproduction that informs wild conservation strategies.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Education and Advocacy</h4>
+                        <p>Healthy, well-managed captive birds inspire public support for conservation. Share knowledge and passion to build conservation-minded communities.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Reintroduction Potential</h4>
+                        <p>While currently not practiced for Palm Cockatoos, well-documented captive lineages provide options for future conservation translocation programs.</p>
+                    </div>
+                </div>
+
+                <h3>Ethical Aviculture Practices</h3>
+                <p>Standards that distinguish responsible keepers:</p>
+                <ul>
+                    <li><strong>Legal Compliance:</strong> Full adherence to CITES, national, and provincial regulations demonstrates commitment to conservation frameworks</li>
+                    <li><strong>Transparent Record Keeping:</strong> Open documentation of acquisitions, breeding, and disposals supports traceability and prevents illegal trade laundering</li>
+                    <li><strong>Genetic Diversity:</strong> Prioritise outcrossing and maintain maximum genetic variation within captive populations</li>
+                    <li><strong>Welfare Standards:</strong> Housing, nutrition, and enrichment that exceed minimum requirements</li>
+                    <li><strong>Education:</strong> Share knowledge freely; mentor new keepers; participate in conservation discussions</li>
+                    <li><strong>Financial Support:</strong> Contribute to in-situ conservation projects and avian research initiatives</li>
+                </ul>
+
+                <h3>South African Conservation Context</h3>
+                <p>Local opportunities for Palm Cockatoo conservation support:</p>
+                <ul>
+                    <li><strong>World Parrot Trust:</strong> International organisation with African programs; membership and donations support field conservation</li>
+                    <li><strong>BirdLife South Africa:</strong> While focused on indigenous species, their conservation approach and research benefit all parrot conservation</li>
+                    <li><strong>University Research:</strong> Support studies on parrot cognition, behaviour, and welfare at South African institutions</li>
+                    <li><strong>Local Avicultural Societies:</strong> Participate in breed registry programs and conservation breeding initiatives</li>
+                    <li><strong>Public Education:</strong> Open days, school visits, and social media engagement raise conservation awareness</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-globe-africa"></i> The Avian Luxe Conservation Pledge</h3>
+                    <p>We commit to ethical aviculture that prioritises bird welfare, supports wild conservation, and advances scientific knowledge. Every breeding decision, every bird placement, and every educational interaction reflects our dedication to ensuring Palm Cockatoos thrive both in captivity and in their native forests for generations to come.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/Gvv2AWc.jpeg" alt="Conservation">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 30: Resources -->
+    <section id="ch30" class="chapter">
+        <div class="chapter-header">
+            <div class="chapter-number">30</div>
+            <h2 class="chapter-title">Resources and Further Reading</h2>
+        </div>
+        <div class="chapter-content">
+            <div class="chapter-text">
+                <p>Continuous learning distinguishes exceptional aviculturists. This curated resource list provides starting points for deeper exploration of Palm Cockatoo biology, behaviour, and care. We encourage critical evaluation of all sources and active participation in professional networks.</p>
+
+                <h3>Essential Literature</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Parrots of the World</h4>
+                        <p>Joseph M. Forshaw. The definitive taxonomic reference; essential for understanding species relationships and identification.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Manual of Parrot Behavior</h4>
+                        <p>Edited by Andrew Luescher. Comprehensive behavioural reference covering training, problem solving, and welfare.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Avian Medicine and Surgery</h4>
+                        <p>Edited by Robert Altman et al. Foundational veterinary text; valuable for advanced keepers working closely with veterinarians.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>The Biology of the Cacatuidae</h4>
+                        <p>Ian Rowley. Seminal work on cockatoo biology, behaviour, and conservation; out of print but available through libraries.</p>
+                    </div>
+                </div>
+
+                <h3>Professional Organisations</h3>
+                <ul>
+                    <li><strong>World Parrot Trust:</strong> www.parrots.org - Conservation, education, and research support</li>
+                    <li><strong>Association of Avian Veterinarians:</strong> www.aav.org - Veterinary standards, continuing education, member directory</li>
+                    <li><strong>International Ornithologists' Union:</strong> www.internationalornithology.org - Taxonomic authority and research</li>
+                    <li><strong>South African Veterinary Association:</strong> www.sava.co.za - Local veterinary resources and events</li>
+                    <li><strong>Parrot Society of Australia:</strong> www.parrotsociety.org.au - Regional expertise applicable to South African conditions</li>
+                </ul>
+
+                <h3>Online Resources</h3>
+                <ul>
+                    <li><strong>Psittacine Research:</strong> Academic databases (PubMed, Google Scholar) for peer-reviewed research</li>
+                    <li><strong>Avian Enrichment:</strong> www.avianenrichment.com - Evidence-based enrichment strategies</li>
+                    <li><strong>Parrot Information:</strong> www.parrotinfo.com - Comprehensive species profiles and care guides</li>
+                    <li><strong>BirdTricks:</strong> www.birdtricks.com - Training resources and behavioural consultations</li>
+                    <li><strong>Feathered Follies:</strong> South African parrot community forum for local advice and networking</li>
+                </ul>
+
+                <h3>South African Suppliers</h3>
+                <p>Reliable local sources for equipment, food, and supplies:</p>
+                <ul>
+                    <li><strong>Vetafarm South Africa:</strong> Australian-formulated feeds and supplements; local distribution</li>
+                    <li><strong>Avi-Plus:</strong> South African-manufactured avian nutrition products</li>
+                    <li><strong>Feathered Friends:</strong> Cage and aviary suppliers in major centres</li>
+                    <li><strong>Local hardwood suppliers:</strong> For perch and nest box construction; ensure untreated, pesticide-free timber</li>
+                    <li><strong>Specialist importers:</strong> For hard-to-source items; verify CITES compliance for any biological materials</li>
+                </ul>
+
+                <h3>Continuing Education</h3>
+                <p>Commit to lifelong learning:</p>
+                <ul>
+                    <li>Attend avian veterinary conferences and workshops</li>
+                    <li>Participate in online courses through universities and professional organisations</li>
+                    <li>Join local and international avicultural societies</li>
+                    <li>Subscribe to peer-reviewed journals (Journal of Avian Medicine and Surgery)</li>
+                    <li>Mentor under experienced breeders; offer mentorship as you gain expertise</li>
+                    <li>Document and share your own observations and innovations</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3><i class="fas fa-book-open"></i> Final Thoughts from Avian Luxe</h3>
+                    <p>This guide represents current best practice, but aviculture continuously evolves. Stay curious, remain humble, and always prioritise your birds' welfare over convenience, profit, or pride. The Palm Cockatoos in our care depend entirely on our knowledge, compassion, and commitment. Honour that trust every single day.</p>
+                </div>
+            </div>
+            <div class="chapter-image">
+                <img src="https://i.imgur.com/5LtKMII.jpeg" alt="Resources and Learning">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="https://i.imgur.com/UXMiTzz.jpeg" alt="Avian Luxe Logo" class="footer-logo">
+            <div class="footer-brand">AVIAN LUXE</div>
+            <div class="footer-tagline">"Created with love, by Avian Luxe"</div>
+            <p style="color: #888; max-width: 600px; margin: 1rem auto;">
+                Dedicated to the exceptional care of Palm Cockatoos in South Africa. 
+                This guide reflects our commitment to avicultural excellence, conservation, and the profound bond between humans and these magnificent birds.
+            </p>
+            <div class="footer-date">
+                <i class="far fa-calendar-alt"></i> 15 June 2026
+            </div>
+            <div style="margin-top: 2rem; color: #666; font-size: 0.9rem;">
+                <p>All rights reserved. No part of this publication may be reproduced without written permission.</p>
+                <p style="margin-top: 0.5rem;">For educational purposes only. Always consult qualified avian veterinarians for medical advice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '100%';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.background = 'rgba(26, 26, 26, 0.95)';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.padding = '1rem';
+            navLinks.style.gap = '1rem';
+        }
+
+        // Smooth Scroll to Section
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Back to Top Functionality
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Show/Hide Back to Top Button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.3)';
+            } else {
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Intersection Observer for Chapter Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Apply animation to chapters
+        document.querySelectorAll('.chapter').forEach(chapter => {
+            chapter.style.opacity = '0';
+            chapter.style.transform = 'translateY(30px)';
+            chapter.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(chapter);
+        });
+
+        // TOC Card Hover Effects
+        document.querySelectorAll('.toc-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px) scale(1.02)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Chapter Image Hover Effects
+        document.querySelectorAll('.chapter-image').forEach(img => {
+            img.addEventListener('mouseenter', function() {
+                this.querySelector('img').style.transform = 'scale(1.08)';
+            });
+            img.addEventListener('mouseleave', function() {
+                this.querySelector('img').style.transform = 'scale(1)';
+            });
+        });
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Dynamic Year Update (though we have specific date)
+        const currentYear = new Date().getFullYear();
+        console.log('Avian Luxe Palm Cockatoo Guide - 2026 Edition');
+    </script>
+</body>
+</html>
+
+
